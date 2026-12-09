@@ -1,588 +1,768 @@
 
-<!-- =========================================================
-     VEERESHA | FUTURISTIC DEVELOPER PORTFOLIO
-     Midnight Navy • Electric Cyan • Neon Purple
-========================================================== -->
+<!-- ============================================================
+     VEERESHA | GITHUB PROFILE README
+     FUTURISTIC DEVELOPER PORTFOLIO
+     Theme: Midnight Black | Neon Cyan | Electric Purple
+     GitHub: veeresha2444
+=============================================================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,30:172554,65:4C1D95,100:0891B2&text=VEERESHA&fontSize=75&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL%20STACK%20DEVELOPER&descSize=17&descAlignY=58&animation=fadeIn"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=800&color=22D3EE&center=true&vCenter=true&width=800&lines=Hello%2C+I'm+Veeresha+%F0%9F%91%8B;Java+Full+Stack+Developer;Backend+%7C+Cloud+%7C+Cybersecurity;Building+Modern+Software+Solutions;Turning+Ideas+Into+Reality+%F0%9F%9A%80" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:020617,25:172554,55:4C1D95,80:0891B2,100:06B6D4&text=VEERESHA&fontSize=90&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20JAVA%20FULL%20STACK%20%7C%20CLOUD&descSize=18&descAlignY=60&animation=fadeIn"/>
 
 <br/>
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2200&pause=700&color=22D3EE&center=true&vCenter=true&width=900&lines=Hello%2C+I'm+Veeresha+%F0%9F%91%8B;Java+Full+Stack+Developer;Backend+%7C+Cloud+%7C+Cybersecurity;Software+Testing+%7C+Quality+Assurance;Building+Practical+Technology+Solutions;Think.+Code.+Test.+Debug.+Improve."/>
+
+<br/><br/>
+
 <a href="https://veeresha2444.github.io/">
-<img src="https://img.shields.io/badge/EXPLORE%20PORTFOLIO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/MY_PORTFOLIO-EXPLORE-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 <a href="https://linkedin.com/in/veereshaganji">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:ganjiveeresh99@gmail.com">
-<img src="https://img.shields.io/badge/CONTACT%20ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://github.com/veeresha2444">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=veeresha2444&label=PROFILE%20VISITORS&color=06B6D4&style=for-the-badge"/>
-<img src="https://img.shields.io/github/followers/veeresha2444?label=FOLLOWERS&style=for-the-badge&color=7C3AED"/>
+<img src="https://img.shields.io/github/followers/veeresha2444?label=FOLLOWERS&style=for-the-badge&color=8B5CF6&logo=github"/>
+
+<br/><br/>
+
+**📍 Bengaluru, Karnataka, India**
 
 </div>
 
 ---
 
-<!-- 01 HERO INTRODUCTION -->
+# ✦ 01 — THE DEVELOPER BEHIND THE CODE
 
 <div align="center">
 
-## 01 / DEVELOPER INTRODUCTION
+<img width="100%" src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1800&q=90" alt="Technology and computer engineering"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:06B6D4,50:8B5CF6,100:06B6D4"/>
+<br/><br/>
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="330"/>
-
-# Hey, I'm Veeresha.
-
-### Computer Science Graduate | Software Developer
-
-**I don't just write code. I build solutions, explore technologies, and turn ideas into working applications.**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2400&pause=800&color=22D3EE&center=true&vCenter=true&width=850&lines=Initializing+Developer+Profile...;Loading+Java+Full+Stack+Developer...;Passionate+About+Building+Technology;Think.+Code.+Test.+Debug.+Improve."/>
 
 </div>
 
-<table>
-<tr>
-<td width="50%">
+## Hello, I'm Veeresha 👋
 
-**DEVELOPER PROFILE**
+I am a Computer Science graduate from **PES University, Bengaluru**, with knowledge of Java, Python, SQL, full-stack development, cloud computing, cybersecurity and software testing fundamentals.
 
-- 🎓 B.Tech Computer Science
-- 📍 Bengaluru, India
-- 💻 Java & Full Stack Development
-- ⚙️ Backend Engineering
-- ☁️ Cloud Computing
-- 🔐 Cybersecurity
+I enjoy building practical applications, understanding technical problems, analyzing system behavior and continuously improving my engineering skills.
 
-</td>
-<td width="50%">
+My experience includes cybersecurity log analysis, AWS cloud deployment, backend development and data-driven applications.
 
-**QUICK OVERVIEW**
-
-- 6 Software Projects
-- 3 Training / Internship Experiences
-- Java, Python & JavaScript
-- Spring Boot & React
-- MySQL & AWS
-- Open to IT Opportunities
-
-</td>
-</tr>
-</table>
+### MY PROFESSIONAL INTERESTS
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-16A34A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LOCATION-BENGALURU-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/JAVA_FULL_STACK-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/BACKEND_DEVELOPMENT-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SOFTWARE_TESTING-16A34A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CLOUD_COMPUTING-0891B2?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/CYBERSECURITY-8B5CF6?style=for-the-badge"/>
 
 </div>
+
+### MY DEVELOPER IDENTITY IN JAVA
+
+```java
+public class Veeresha {
+
+    private static final String NAME = "Veeresha";
+    private static final String DEGREE = "B.Tech in Computer Science";
+    private static final String UNIVERSITY = "PES University";
+    private static final String LOCATION = "Bengaluru, India";
+
+    private static final String[] TECHNICAL_INTERESTS = {
+        "Java Full Stack Development",
+        "Spring Boot & Microservices",
+        "Software Testing & QA",
+        "Cybersecurity & Cloud Computing"
+    };
+
+    private static final String[] CURRENTLY_LEARNING = {
+        "Advanced Java",
+        "Spring Boot",
+        "React",
+        "Data Structures & Algorithms"
+    };
+
+    public static void main(String[] args) {
+        System.out.println("Welcome to my developer journey!");
+        System.out.println("Think. Code. Test. Debug. Improve.");
+    }
+}
+```
 
 ---
 
-<!-- 02 ABOUT ME -->
-
-## 02 / THE STORY BEHIND THE DEVELOPER
-
-<img align="right" width="280" src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif"/>
-
-My journey in technology started with curiosity about how software applications work.
-
-During my Computer Science degree, I developed an interest in programming, databases, application development, and cloud technologies.
-
-As I continued learning, I started building practical projects that helped me understand how different technologies work together.
-
-Today, I focus on developing my skills in **Java Full Stack Development, Backend Engineering, Cloud Computing, and Cybersecurity.**
-
-I believe the best way to learn technology is to build something real, understand the problems, and continuously improve the solution.
-
-<br clear="right"/>
+# ✦ 02 — PROFESSIONAL PROFILE
 
 <div align="center">
 
-### MY DEVELOPMENT MINDSET
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2200&pause=600&color=8B5CF6&center=true&vCenter=true&width=700&lines=Think+%E2%86%92+Design;Design+%E2%86%92+Develop;Develop+%E2%86%92+Test;Test+%E2%86%92+Improve;Repeat+%E2%86%92+Innovate" />
+<img width="100%" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1800&q=90" alt="Professional software developer workstation"/>
 
 </div>
 
+## PROFESSIONAL SUMMARY
+
+Computer Science graduate with knowledge of Python, Java, SQL and software testing fundamentals. Experienced in cybersecurity log analysis, identifying suspicious activities and developing data-driven applications. Strong analytical thinking, attention to detail and problem-solving skills. Eager to contribute to quality assurance through video assessment, accurate reporting and AI-powered quality evaluation.
+
+### QUICK PROFILE
+
+| Category | Details |
+|:---|:---|
+| Name | Veeresha |
+| Location | Bengaluru, Karnataka, India |
+| Education | B.Tech in Computer Science |
+| University | PES University |
+| Graduation Year | 2026 |
+| Programming Languages | Java, Python, JavaScript, SQL |
+| Development | Spring Boot, React, REST APIs |
+| Other Interests | QA, Cloud Computing, Cybersecurity |
+
 ---
 
-<!-- 03 CAREER TIMELINE -->
+# ✦ 03 — PROFESSIONAL EXPERIENCE
 
-## 03 / CAREER JOURNEY
+<div align="center">
 
-<details open>
-<summary><b>01 — Full Stack Development Training | Kodnest Technologies</b></summary>
+<img width="100%" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=90" alt="Modern professional workspace"/>
 
-**Bengaluru, India | April 2026 – Present**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2300&pause=700&color=22D3EE&center=true&vCenter=true&width=850&lines=Learning+From+Real+World+Experience;Developing+Technical+Skills;Building+Professional+Expertise;Turning+Knowledge+Into+Practical+Work."/>
 
-<img src="https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/MYSQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/WEB%20DEVELOPMENT-0891B2?style=flat-square"/>
+</div>
 
-- Learning Java programming and object-oriented concepts.
+## 💻 01 — FULL STACK DEVELOPMENT TRAINING
+
+<div align="center">
+
+<img width="100%" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1800&q=90" alt="Software development team collaborating"/>
+
+</div>
+
+### Kodnest Technologies
+
+**Bengaluru, Karnataka, India**
+
+`April 2026 – Present`
+
+**Responsibilities and learning**
+
+- Learning Java programming and object-oriented programming concepts.
 - Practicing MySQL and database operations.
 - Developing frontend applications.
-- Building hands-on development projects.
-- Learning manual testing and software development practices.
+- Practicing manual testing through hands-on exercises.
+- Building practical applications through real-world projects.
+- Improving software development and problem-solving skills.
 
-</details>
+**TECHNOLOGIES**
 
-<details>
-<summary><b>02 — Cybersecurity Research Intern | CCNCS, PES University</b></summary>
-
-**Bengaluru, India | January 2026 – May 2026**
-
-<img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/SYSMON-0078D4?style=flat-square"/>
-<img src="https://img.shields.io/badge/MACHINE%20LEARNING-7C3AED?style=flat-square"/>
-
-- Worked on fileless malware detection.
-- Analyzed Sysmon security events.
-- Explored suspicious process behavior.
-- Studied PowerShell and Living-off-the-Land techniques.
-- Developed detection rules for suspicious activities.
-
-</details>
-
-<details>
-<summary><b>03 — Cloud Computing Intern | Winsun Global Tech</b></summary>
-
-**Bengaluru, India | January 2023 – May 2023**
-
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/EC2-FF9900?style=flat-square"/>
-<img src="https://img.shields.io/badge/S3-569A31?style=flat-square"/>
-
-- Gained exposure to AWS cloud services.
-- Worked with EC2, S3, and IAM concepts.
-- Learned cloud deployment fundamentals.
-- Explored scalability, availability, and access management.
-
-</details>
+`Java` `MySQL` `HTML` `CSS` `JavaScript` `Manual Testing`
 
 ---
 
-<!-- 04 PROJECT SHOWCASE -->
+## ☁️ 02 — CLOUD ENGINEERING INTERN — AWS
 
 <div align="center">
 
-# 04 / THE PROJECT LAB
-
-### Ideas transformed into working applications.
+<img width="100%" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1800&q=90" alt="Cloud computing and global infrastructure"/>
 
 </div>
 
-<!-- PROJECT 01 -->
+### Winsun Global Tech
 
-### ◈ PROJECT 01 — NEXORA HR
+**Bengaluru, Karnataka, India**
 
-**Employee Management & Workforce Analytics System**
+`January 2023 – May 2023`
 
-<img src="https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/SPRING%20BOOT-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/REACT-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/MYSQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/HIBERNATE-59666C?style=flat-square&logo=hibernate&logoColor=white"/>
+**Responsibilities and learning**
 
-**THE IDEA**
+- Deployed backend applications on AWS EC2.
+- Used Amazon S3 for file storage.
+- Learned cloud deployment fundamentals.
+- Explored scalability and application availability.
+- Configured IAM permissions to manage access and improve cloud security.
 
-Employee information, salary management, and workforce reporting require organized data and reliable application logic.
+**TECHNOLOGIES**
 
-**THE SOLUTION**
+`AWS` `EC2` `S3` `IAM` `Cloud Computing`
 
-Developed a full-stack employee management application with:
+---
 
-- Employee CRUD operations.
-- REST API integration.
-- Spring Boot backend.
-- Hibernate and MySQL database operations.
-- OOP and polymorphism-based salary calculations.
-- React-based workforce analytics.
+## 🔐 03 — CYBERSECURITY RESEARCH INTERN
 
-**ARCHITECTURE**
+<div align="center">
 
-`React → REST API → Spring Boot → Hibernate → MySQL`
+<img width="100%" src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1800&q=90" alt="Cybersecurity operations and digital security"/>
+
+</div>
+
+### CCNCS — PES University
+
+**Bengaluru, Karnataka, India**
+
+`January 2026 – May 2026`
+
+**Responsibilities and achievements**
+
+- Developed a Python-based malware detection system.
+- Analyzed 500+ Sysmon events daily to identify suspicious activities.
+- Created 12+ detection rules for PowerShell abuse, MSHTA execution and Rundll32 misuse.
+- Tested the system using attack simulations.
+- Achieved 100% detection accuracy with zero false negatives in the reported tests.
+
+**TECHNOLOGIES**
+
+`Python` `Sysmon` `Machine Learning` `Random Forest` `Cybersecurity`
+
+---
+
+# ✦ 04 — PROJECTS & ENGINEERING LAB
+
+<div align="center">
+
+<img width="100%" src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1800&q=90" alt="Advanced technology and engineering workspace"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2300&pause=700&color=A78BFA&center=true&vCenter=true&width=850&lines=Ideas+Into+Applications;Engineering+Through+Experimentation;Building+Practical+Solutions;Six+Projects.+Continuous+Learning."/>
+
+</div>
+
+---
+
+## 🚀 PROJECT 01 — NEXORA HR
+
+### Employee Management & Workforce Analytics System
+
+<div align="center">
+
+<img width="100%" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1800&q=90" alt="Business analytics and workforce dashboard"/>
+
+</div>
+
+### TECHNOLOGY STACK
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,react,mysql&theme=dark"/>
+
+</div>
+
+`Java` `Spring Boot` `Hibernate` `JDBC` `MySQL` `React`
+
+### PROJECT OVERVIEW
+
+Developed an employee management system with CRUD operations, salary policies and department analytics using Spring Boot and React.
+
+### IMPLEMENTATION
+
+- Developed employee create, read, update and delete operations.
+- Built REST APIs using Spring Boot.
+- Integrated Hibernate/JPA, JDBC and MySQL.
+- Applied OOP and polymorphism for database and salary management.
+- Created a React interface for employee operations and analytics.
+- Organized backend and frontend application functionality.
+
+### APPLICATION ARCHITECTURE
+
+<div align="center">
+
+`REACT` → `REST API` → `SPRING BOOT` → `HIBERNATE` → `MYSQL`
+
+</div>
+
+<div align="center">
 
 <a href="https://github.com/veeresha2444/Nexora-HR-Employee-Management-Workforce-Analytics-System">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-06B6D4?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT_SOURCE-06B6D4?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
+</div>
 
 ---
 
-<!-- PROJECT 02 -->
+## 🌐 PROJECT 02 — ECHOES OF VANISHING VOICES
 
-### ◈ PROJECT 02 — ECHOES OF VANISHING VOICES
+### AI Language Translation Platform
 
-**AI-Based Language Translation Platform**
+<div align="center">
 
-<img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/FLASK-000000?style=flat-square&logo=flask&logoColor=white"/>
-<img src="https://img.shields.io/badge/PYTORCH-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/NLP-8B5CF6?style=flat-square"/>
-<img src="https://img.shields.io/badge/TRANSFORMERS-FFD21E?style=flat-square"/>
+<img width="100%" src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1800&q=90" alt="Artificial intelligence and language technology"/>
 
-**THE IDEA**
+</div>
 
-Low-resource Indian languages have limited digital translation resources, making language accessibility difficult.
+### TECHNOLOGY STACK
 
-**THE SOLUTION**
+<div align="center">
 
-Developed an AI-powered translation platform focused on:
+<img src="https://skillicons.dev/icons?i=python,flask,pytorch&theme=dark"/>
 
-- Konkani language processing.
-- Lambani language processing.
-- Text preprocessing and tokenization.
-- mBART-based multilingual translation.
-- BERT-based language representations.
-- Flask REST API integration.
+</div>
 
-**REPORTED PROJECT METRICS**
+`Python` `Flask` `mBART` `BERT` `NLTK`
 
-| Metric | Value |
-|:---|:---:|
+### PROJECT OVERVIEW
+
+Built an NLP translation platform for endangered languages using mBART and Flask REST APIs.
+
+The platform focuses on supporting low-resource Indian languages, including **Konkani and Lambani**.
+
+### IMPLEMENTATION
+
+- Implemented text preprocessing and tokenization.
+- Used mBART for multilingual translation.
+- Used BERT for language representations.
+- Built translation inference with JSON responses.
+- Integrated translation functionality through Flask REST APIs.
+- Worked on improving language accessibility through NLP.
+
+### REPORTED PROJECT METRICS
+
+| Metric | Result |
+|:---|---:|
 | BLEU Score | 4.25 |
-| Accuracy | 88% |
+| Translation Accuracy | 88% |
 | Backend Uptime | 99.2% |
 
+<div align="center">
+
 <a href="https://echoes-of-vanishing-voices-reviving.onrender.com/">
-<img src="https://img.shields.io/badge/LIVE%20APPLICATION-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/OPEN_LIVE_APPLICATION-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
+</div>
+
 ---
 
-<!-- PROJECT 03 -->
+## 🛡️ PROJECT 03 — FILELESS MALWARE & LIVING-OFF-THE-LAND ATTACK DETECTION
 
-### ◈ PROJECT 03 — FILELESS MALWARE DETECTION
+### Behavior-Based Cybersecurity Detection System
 
-**Behavior-Based Malware Detection System**
+<div align="center">
 
-<img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/RANDOM%20FOREST-228B22?style=flat-square"/>
-<img src="https://img.shields.io/badge/SYSMON-0078D4?style=flat-square"/>
-<img src="https://img.shields.io/badge/STREAMLIT-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+<img width="100%" src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1800&q=90" alt="Cybersecurity and digital threat protection"/>
 
-**THE IDEA**
+</div>
 
-Some malware can misuse legitimate system tools instead of relying on traditional malicious executable files.
+### TECHNOLOGY STACK
 
-**THE SOLUTION**
+<div align="center">
 
-Developed a behavior-based detection approach to identify suspicious system activities.
+<img src="https://skillicons.dev/icons?i=python&theme=dark"/>
 
-- Collected system activity using Sysmon.
-- Analyzed process and PowerShell events.
-- Explored DNS and network-related events.
-- Studied Living-off-the-Land attack techniques.
+</div>
+
+`Python` `Sysmon` `Machine Learning` `Random Forest`
+
+### PROJECT OVERVIEW
+
+Developed a Python-based malware detection system using Sysmon logs to monitor PowerShell, DNS, network and process activities.
+
+### IMPLEMENTATION
+
+- Collected and analyzed Sysmon events.
+- Monitored suspicious PowerShell activities.
+- Examined DNS and network-related events.
+- Analyzed process behavior.
 - Applied Random Forest classification.
-- Developed detection rules for suspicious behavior.
+- Developed command-line output for threat detection and behavioral analysis.
+- Studied Living-off-the-Land attack techniques.
 
-**Reported model accuracy: 96%.**
+<div align="center">
+
+<img src="https://img.shields.io/badge/REPORTED_MODEL_ACCURACY-96%25-16A34A?style=for-the-badge"/>
+
+</div>
 
 ---
 
-<!-- PROJECT 04 -->
+## 📊 PROJECT 04 — APPLICATION MONITORING & OBSERVABILITY DASHBOARD
 
-### ◈ PROJECT 04 — APPLICATION MONITORING DASHBOARD
+### Real-Time Application Monitoring Platform
 
-**Real-Time Application Observability System**
+<div align="center">
 
-<img src="https://img.shields.io/badge/DOCKER-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/KAFKA-231F20?style=flat-square&logo=apachekafka&logoColor=white"/>
-<img src="https://img.shields.io/badge/PROMETHEUS-E6522C?style=flat-square&logo=prometheus&logoColor=white"/>
-<img src="https://img.shields.io/badge/GRAFANA-F46800?style=flat-square&logo=grafana&logoColor=white"/>
-<img src="https://img.shields.io/badge/LOKI-F5A623?style=flat-square"/>
+<img width="100%" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1800&q=90" alt="Data analytics and application monitoring"/>
 
-**THE IDEA**
+</div>
 
-Application performance needs to be monitored to identify errors, latency, and unusual system behavior.
+### TECHNOLOGY STACK
 
-**THE SOLUTION**
+<div align="center">
 
-Built a monitoring environment using:
+<img src="https://skillicons.dev/icons?i=nodejs,docker,kafka,prometheus,grafana&theme=dark"/>
 
-- Docker Compose for service management.
-- Kafka for event streaming.
-- Prometheus for metric collection.
-- Grafana for dashboard visualization.
-- Loki for centralized log management.
-- Application request and response monitoring.
+</div>
 
-**MONITORING FLOW**
+`Node.js` `Docker` `Kafka` `Prometheus` `Grafana` `Loki`
 
-`Application → Kafka → Prometheus / Loki → Grafana`
+### PROJECT OVERVIEW
+
+Built an observability platform for distributed services to track API metrics and logs in real time from one dashboard.
+
+### IMPLEMENTATION
+
+- Built an application monitoring environment using Docker.
+- Sent logs through an Apache Kafka pipeline.
+- Stored logs in Loki.
+- Displayed Prometheus metrics in Grafana.
+- Monitored latency, throughput and error rates.
+- Centralized application metrics and logs in one dashboard.
+
+### MONITORING ARCHITECTURE
+
+<div align="center">
+
+`APPLICATION` → `KAFKA` → `LOKI / PROMETHEUS` → `GRAFANA`
+
+</div>
+
+<div align="center">
 
 <a href="https://github.com/veeresha2444/Application-Monitoring-Dashboard">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-06B6D4?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT_SOURCE-06B6D4?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
+</div>
 
 ---
 
-<!-- PROJECT 05 -->
+## 💊 PROJECT 05 — MEDICINE SUPPLY MANAGEMENT SYSTEM
 
-### ◈ PROJECT 05 — MEDICINE SUPPLY MANAGEMENT
+### Cloud-Based Inventory & Analytics Dashboard
 
-**Cloud-Based Inventory & Analytics Dashboard**
+<div align="center">
 
-<img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/STREAMLIT-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/FLASK-000000?style=flat-square&logo=flask&logoColor=white"/>
-<img src="https://img.shields.io/badge/MYSQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img width="100%" src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1800&q=90" alt="Healthcare and medicine technology"/>
 
-**THE IDEA**
+</div>
 
-Medicine inventory requires proper tracking of products, suppliers, stock levels, and orders.
+### TECHNOLOGY STACK
 
-**THE SOLUTION**
+<div align="center">
 
-Developed a cloud-based management application featuring:
+<img src="https://skillicons.dev/icons?i=python,flask,mysql&theme=dark"/>
+
+</div>
+
+`Python` `Streamlit` `Flask` `MySQL` `Pandas` `Matplotlib`
+
+### PROJECT OVERVIEW
+
+Developed a cloud-based medicine inventory application to manage stock, suppliers and inventory analytics.
+
+### IMPLEMENTATION
 
 - Medicine inventory management.
 - Supplier and purchase management.
-- Database integration.
+- MySQL database integration.
 - Low-stock alerts.
 - Administrative access.
 - Inventory analytics dashboard.
+- Cloud-hosted application deployment.
+
+<div align="center">
 
 <a href="https://medicine-supplies.streamlit.app/">
-<img src="https://img.shields.io/badge/OPEN%20LIVE%20PROJECT-16A34A?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/OPEN_LIVE_PROJECT-16A34A?style=for-the-badge&logo=streamlit&logoColor=white"/>
 </a>
+
+</div>
 
 ---
 
-<!-- PROJECT 06 -->
+## 🛒 PROJECT 06 — ONLINE SHOPPING MANAGEMENT SYSTEM
 
-### ◈ PROJECT 06 — ONLINE SHOPPING MANAGEMENT
+### Java-Based Shopping Application
 
-**Java-Based Shopping Application**
+<div align="center">
 
-<img src="https://img.shields.io/badge/JAVA%2017-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/HIBERNATE-59666C?style=flat-square&logo=hibernate&logoColor=white"/>
-<img src="https://img.shields.io/badge/MYSQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MAVEN-C71A36?style=flat-square&logo=apachemaven&logoColor=white"/>
+<img width="100%" src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1800&q=90" alt="Online shopping and e-commerce"/>
 
-**THE IDEA**
+</div>
 
-Shopping applications need structured data management and reliable database transactions.
+### TECHNOLOGY STACK
 
-**THE SOLUTION**
+<div align="center">
 
-Built a Java application using:
+<img src="https://skillicons.dev/icons?i=java,hibernate,mysql,maven&theme=dark"/>
 
-- Java 17.
-- Hibernate ORM.
-- MySQL database.
+</div>
+
+`Java 17` `Hibernate` `MySQL` `Maven`
+
+### PROJECT OVERVIEW
+
+Developed an online shopping management application using Java and Hibernate for structured data management.
+
+### IMPLEMENTATION
+
+- Java 17 application development.
+- Hibernate ORM integration.
+- MySQL database operations.
 - DAO design pattern.
 - Entity relationships.
 - Transaction management and rollback.
 - Maven dependency management.
 
+<div align="center">
+
 <a href="https://github.com/veeresha2444/online-shopping">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-06B6D4?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT_SOURCE-06B6D4?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
+</div>
+
 ---
 
-<!-- 05 TECHNOLOGY ECOSYSTEM -->
+# ✦ 05 — TECHNOLOGY ECOSYSTEM
 
 <div align="center">
 
-# 05 / TECHNOLOGY ECOSYSTEM
-
-### Technologies I work with and continue to explore.
+<img width="100%" src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1800&q=90" alt="Computer hardware and technology"/>
 
 </div>
 
-### PROGRAMMING LANGUAGES
+## PROGRAMMING LANGUAGES
 
 <div align="center">
+
 <img src="https://skillicons.dev/icons?i=java,python,javascript&theme=dark"/>
+
+<br/>
+
+`Java` `Python` `JavaScript` `SQL` `OOPs` `DSA`
+
 </div>
 
-### FRONTEND ENGINEERING
+## FRONTEND DEVELOPMENT
 
 <div align="center">
+
 <img src="https://skillicons.dev/icons?i=html,css,js,react,redux,vite&theme=dark"/>
+
+<br/>
+
+`HTML` `CSS` `JavaScript` `React.js`
+
 </div>
 
-### BACKEND ENGINEERING
+## BACKEND DEVELOPMENT
 
 <div align="center">
+
 <img src="https://skillicons.dev/icons?i=spring,hibernate,maven,nodejs,flask&theme=dark"/>
+
+<br/>
+
+`Spring Boot` `JDBC` `Hibernate` `Microservices` `REST APIs`
+
 </div>
 
-### DATABASE TECHNOLOGIES
+## DATABASE TECHNOLOGIES
 
 <div align="center">
+
 <img src="https://skillicons.dev/icons?i=mysql&theme=dark"/>
+
+<br/>
+
+`MySQL` `Database Operations` `SQL Queries`
+
 </div>
 
-### CLOUD & DEVOPS
+## CLOUD & DEVOPS
 
 <div align="center">
+
 <img src="https://skillicons.dev/icons?i=aws,docker,kafka,prometheus,grafana&theme=dark"/>
+
+<br/>
+
+`AWS` `Docker` `Kafka` `Prometheus` `Grafana` `Loki`
+
 </div>
 
-### DEVELOPMENT TOOLS
+## DEVELOPMENT TOOLS
 
 <div align="center">
+
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark"/>
+
+<br/>
+
+`Git` `GitHub` `VS Code` `Postman`
+
 </div>
 
 ---
 
-<!-- 06 SKILL VISUALIZATION -->
+# ✦ 06 — ENGINEERING SKILLS
 
 <div align="center">
 
-# 06 / ENGINEERING SKILLS
+<img width="100%" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1800&q=90" alt="Software engineering and technical learning"/>
 
 </div>
 
-### PROGRAMMING
+## PROGRAMMING
 
-| Skill | Level |
-|:---|:---|
-| Java | Intermediate |
-| Python | Intermediate |
-| JavaScript | Learning |
-| SQL | Intermediate |
+- Object-Oriented Programming (OOPs)
+- Data Structures and Algorithms (DSA)
+- Python
+- Java
+- SQL
 
-### WEB DEVELOPMENT
+## FULL STACK DEVELOPMENT
 
-| Skill | Level |
-|:---|:---|
-| HTML & CSS | Intermediate |
-| React | Learning |
-| Spring Boot | Learning |
-| REST APIs | Practical Experience |
+- Spring Boot
+- JDBC
+- Hibernate
+- Microservices
+- MySQL
+- HTML
+- CSS
+- JavaScript
+- React.js
 
-### DATABASE & CLOUD
+## SOFTWARE TESTING & QUALITY ASSURANCE
 
-| Skill | Level |
-|:---|:---|
-| MySQL | Intermediate |
-| Hibernate / JDBC | Practical Experience |
-| AWS | Foundational |
-| Docker | Practical Experience |
+- Manual Testing
+- Functional Testing
+- Test Case Design
+- Defect Identification
+- Automation Scripting
 
-### OTHER TECHNICAL AREAS
+## CLOUD & CYBERSECURITY
 
-`OOP` · `DSA` · `DBMS` · `Manual Testing` · `Cybersecurity` · `Machine Learning` · `Application Monitoring`
+- AWS EC2, S3 and IAM
+- Cloud Deployment Fundamentals
+- Sysmon Event Analysis
+- Fileless Malware Detection
+- Random Forest Classification
+- Application Monitoring
+
+## PROFESSIONAL SKILLS
+
+`Communication Skills` `Analytical Thinking` `Attention to Detail` `Problem-Solving`
 
 ---
 
-<!-- 07 EDUCATION -->
+# ✦ 07 — EDUCATION JOURNEY
 
 <div align="center">
 
-# 07 / EDUCATION JOURNEY
+<img width="100%" src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1800&q=90" alt="University education and learning"/>
 
-### Building the foundation of my engineering career.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2300&pause=800&color=22D3EE&center=true&vCenter=true&width=750&lines=Learning+Is+A+Continuous+Journey;Building+Strong+Technical+Foundations;Growing+Through+Knowledge+And+Practice."/>
 
 </div>
 
-**2026 — B.Tech, Computer Science & Engineering**
+## 🎓 BACHELOR OF TECHNOLOGY — COMPUTER SCIENCE & ENGINEERING
 
-PES University, Bengaluru
+**PES University, Bengaluru**
 
-`7.16 CGPA`
+`2026`
 
-↓
-
-**2023 — Diploma, Computer Science**
-
-Government Polytechnic College
-
-`87.1%`
-
-↓
-
-**2019 — SSLC**
-
-Government High School, Betageri
-
-`83.7%`
+<img src="https://img.shields.io/badge/CGPA-7.16-06B6D4?style=for-the-badge"/>
 
 ---
 
-<!-- 08 CERTIFICATIONS -->
+## 📘 DIPLOMA — COMPUTER SCIENCE & ENGINEERING
+
+**Government Polytechnic College**
+
+`2023`
+
+<img src="https://img.shields.io/badge/PERCENTAGE-87.1%25-8B5CF6?style=for-the-badge"/>
+
+---
+
+## 🏫 SSLC — 10TH GRADE
+
+**Government High School, Betageri**
+
+`2019`
+
+<img src="https://img.shields.io/badge/PERCENTAGE-83.7%25-0891B2?style=for-the-badge"/>
+
+---
+
+# ✦ 08 — ACHIEVEMENTS & CERTIFICATIONS
 
 <div align="center">
 
-# 08 / CERTIFICATIONS & ACHIEVEMENTS
+<img width="100%" src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1800&q=90" alt="Professional achievements and development"/>
 
 </div>
 
-<table>
-<tr>
-<td width="50%" align="center">
+## ☁️ AWS CLOUD COMPUTING INTERN
 
-### ☁️ AWS CLOUD
+**Winsun Global Tech · Bengaluru**
 
-**Cloud Computing Internship**
+`31 May 2023`
 
-Winsun Global Tech
+## 🔐 CYBERSECURITY RESEARCH EXPERIENCE
 
-</td>
-<td width="50%" align="center">
+**CCNCS · PES University**
 
-### 🔐 CYBERSECURITY
+`January 2026 – May 2026`
 
-**Research Internship**
+## PROJECT EXPERIENCE
 
-CCNCS, PES University
-
-</td>
-</tr>
-</table>
-
-### PROJECT EXPERIENCE
-
-- Built six practical software and technology projects.
-- Explored full-stack application development.
-- Practiced cloud infrastructure concepts.
-- Worked on cybersecurity research.
-- Developed application monitoring solutions.
+- Developed six practical software and technology projects.
+- Built full-stack application solutions.
+- Worked with cloud infrastructure concepts.
+- Explored cybersecurity research and event analysis.
+- Developed an application monitoring and observability solution.
+- Practiced database integration and REST API development.
 
 ---
 
-<!-- 09 GITHUB DASHBOARD -->
+# ✦ 09 — GITHUB ANALYTICS
 
 <div align="center">
 
-# 09 / GITHUB ANALYTICS
-
-### My coding activity and development journey.
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=veeresha2444&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=020617"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=veeresha2444&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617"/>
+<img width="100%" src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1800&q=90" alt="Programming and software engineering"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=veeresha2444&theme=tokyonight&hide_border=true&background=020617"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2200&pause=800&color=22D3EE&center=true&vCenter=true&width=700&lines=Every+Commit+Represents+Progress;Learning+Through+Building;Growing+One+Project+At+A+Time."/>
+
+<br/><br/>
+
+### GITHUB PROFILE STATISTICS
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=veeresha2444&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=020617&title_color=22D3EE&icon_color=8B5CF6"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=veeresha2444&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=22D3EE"/>
+
+<br/><br/>
+
+### CONTRIBUTION STREAK
+
+<img width="75%" src="https://streak-stats.demolab.com?user=veeresha2444&theme=tokyonight&hide_border=true&background=020617&ring=22D3EE&fire=8B5CF6&currStreakLabel=22D3EE"/>
 
 </div>
 
 ---
 
-<!-- 10 CONTRIBUTION GRAPH & TROPHIES -->
+# ✦ 10 — CONTRIBUTION GRAPH & TROPHIES
 
 <div align="center">
 
-# 10 / CONTRIBUTION ACTIVITY
+### MY GITHUB CONTRIBUTION ACTIVITY
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=veeresha2444&bg_color=020617&color=22D3EE&line=8B5CF6&point=FFFFFF&area=true&hide_border=true"/>
 
@@ -596,42 +776,42 @@ CCNCS, PES University
 
 ---
 
-<!-- 11 CURRENTLY LEARNING -->
+# ✦ 11 — CURRENTLY LEARNING
 
 <div align="center">
 
-# 11 / CURRENTLY EXPLORING
+<img width="100%" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1800&q=90" alt="Learning software development and programming"/>
 
-### The technologies I'm working to master.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2200&pause=800&color=22D3EE&center=true&vCenter=true&width=750&lines=Always+Learning+Something+New;Strengthening+Core+Java;Exploring+Spring+Boot;Improving+Problem+Solving."/>
 
 </div>
 
 | Technology | Learning Focus |
 |:---|:---|
-| Java | Core Java, Collections, OOP |
+| Java | Advanced Java, Collections, OOP |
 | Spring Boot | REST APIs, Backend Architecture |
-| React | Components, State, Frontend |
+| React | Components, State Management |
 | SQL | Queries, Joins, Optimization |
-| DSA | Problem Solving, Algorithms |
+| DSA | Data Structures, Algorithms |
 | Testing | Manual and Automation Testing |
 | AWS | Cloud Infrastructure |
 | Cybersecurity | Security Monitoring |
 
 ---
 
-<!-- 12 FUTURE ROADMAP -->
+# ✦ 12 — MY DEVELOPMENT ROADMAP
 
 <div align="center">
 
-# 12 / THE ROADMAP
-
-### Progress is built one step at a time.
+<img width="100%" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1800&q=90" alt="Technology team working on software projects"/>
 
 </div>
 
+### MY PROGRESS
+
 - [x] Complete B.Tech in Computer Science.
-- [x] AWS Cloud Computing Internship.
-- [x] Cybersecurity Research Internship.
+- [x] Complete AWS Cloud Computing Internship.
+- [x] Complete Cybersecurity Research Internship.
 - [x] Build practical development projects.
 - [ ] Strengthen Java Full Stack Development.
 - [ ] Improve Data Structures & Algorithms.
@@ -640,80 +820,109 @@ CCNCS, PES University
 - [ ] Contribute to open-source projects.
 - [ ] Grow as a software engineer.
 
----
-
-<!-- 13 DEVELOPER PHILOSOPHY -->
-
 <div align="center">
 
-# 13 / DEVELOPER PHILOSOPHY
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&lines=Stay+Curious.;Think+Beyond+The+Code.;Build+With+Purpose.;Solve+Real+Problems.;Never+Stop+Learning." />
-
-<br/><br/>
-
-### CODE IS A TOOL. PROBLEM SOLVING IS THE PURPOSE.
-
-**Learn → Build → Test → Improve → Innovate**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2200&pause=800&color=A78BFA&center=true&vCenter=true&width=800&lines=Learn.+Build.+Experiment.;Improve.+Repeat.;The+Journey+Never+Stops."/>
 
 </div>
 
 ---
 
-<!-- 14 CONTACT -->
+# ✦ 13 — DEVELOPER PHILOSOPHY
 
 <div align="center">
 
-# 14 / LET'S CONNECT
+<img width="100%" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1800&q=90" alt="Collaborative software development"/>
 
-### Have an idea, opportunity, or interesting project?
+<br/><br/>
 
-I'm open to connecting with developers, recruiters, and technology professionals.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=2400&pause=900&color=22D3EE&center=true&vCenter=true&width=850&lines=Stay+Curious.;Think+Beyond+The+Code.;Build+With+Purpose.;Solve+Real+Problems.;Never+Stop+Learning."/>
+
+<br/><br/>
+
+## CODE IS A TOOL. PROBLEM SOLVING IS THE PURPOSE.
+
+### THINK → DESIGN → DEVELOP → TEST → IMPROVE
+
+</div>
+
+---
+
+# ✦ 14 — LET'S CONNECT
+
+<div align="center">
+
+<img width="100%" src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1800&q=90" alt="Professional collaboration and networking"/>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2300&pause=800&color=22D3EE&center=true&vCenter=true&width=800&lines=Have+An+Opportunity%3F;Let's+Connect+And+Collaborate.;Let's+Build+Something+Meaningful."/>
+
+<br/><br/>
+
+### OPEN TO ENTRY-LEVEL IT OPPORTUNITIES
+
+I am interested in connecting with recruiters, developers and technology professionals. I am open to opportunities across software development, backend development, full-stack development, cloud, cybersecurity and software testing.
 
 <br/>
 
 <a href="https://github.com/veeresha2444">
-<img src="https://img.shields.io/badge/GITHUB-Explore%20My%20Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-EXPLORE_MY_CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://linkedin.com/in/veereshaganji">
-<img src="https://img.shields.io/badge/LINKEDIN-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://veeresha2444.github.io/">
-<img src="https://img.shields.io/badge/PORTFOLIO-Explore%20My%20Work-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE_MY_WORK-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
 <a href="mailto:ganjiveeresh99@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-Send%20Message-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-SEND_MESSAGE-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-📍 Bengaluru, Karnataka, India
-
-📧 ganjiveeresh99@gmail.com
-
-📱 9353549959
+| Contact | Details |
+|:---|:---|
+| Email | ganjiveeresh99@gmail.com |
+| Phone | 9353549959 |
+| LinkedIn | [linkedin.com/in/veereshaganji](https://linkedin.com/in/veereshaganji) |
+| Portfolio | [veeresha2444.github.io](https://veeresha2444.github.io/) |
+| GitHub | [github.com/veeresha2444](https://github.com/veeresha2444) |
+| Location | Bengaluru, Karnataka, India |
 
 </div>
 
 ---
 
-<!-- 15 ANIMATED FOOTER -->
+<!-- ============================================================
+     FUTURISTIC FOOTER
+=============================================================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,40:4C1D95,75:172554,100:020617&height=170&section=footer&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,35:4C1D95,70:172554,100:020617&height=200&section=footer&animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Thanks+for+visiting+my+profile!;Keep+Building.+Keep+Growing.;See+You+In+The+Next+Commit+%F0%9F%9A%80"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2400&pause=900&color=22D3EE&center=true&vCenter=true&width=850&lines=Thanks+For+Visiting+My+GitHub+Profile!;Keep+Building.+Keep+Learning.;See+You+In+The+Next+Commit+%F0%9F%9A%80"/>
+
+<br/><br/>
+
+# VEERESHA
+
+### ENGINEERING THE FUTURE, ONE PROJECT AT A TIME.
 
 <br/>
 
-**VEERESHA | ENGINEERING THE FUTURE**
+<img src="https://img.shields.io/badge/THINK-CODE-06B6D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/TEST-DEBUG-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LEARN-IMPROVE-0891B2?style=for-the-badge"/>
 
-<sub>Designed with passion • Powered by curiosity • Driven by innovation</sub>
+<br/><br/>
+
+<sub>Designed with passion · Powered by curiosity · Driven by continuous learning</sub>
 
 </div>
 
-<!-- END OF README -->
+<!-- END OF VEERESHA GITHUB PROFILE README -->
