@@ -1,7 +1,7 @@
 <!-- =========================================================
      VEERESHA | PROFESSIONAL GITHUB PROFILE
-     Design: Midnight Navy | Neon Cyan | Electric Purple
-     Layout: Experience and Projects = Text Left / Image Right
+     Theme: Midnight Navy | Neon Cyan | Electric Purple
+     Experience and project layout: text left, image right
 ========================================================== -->
 
 <div align="center">
@@ -12,18 +12,10 @@
 
 <br/>
 
-<a href="https://veeresha2444.github.io/">
-<img src="https://img.shields.io/badge/MY_PORTFOLIO-EXPLORE-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-<a href="https://linkedin.com/in/veereshaganji">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:ganjiveeresh99@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/veeresha2444">
-<img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://veeresha2444.github.io/"><img src="https://img.shields.io/badge/MY_PORTFOLIO-EXPLORE-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<a href="https://linkedin.com/in/veereshaganji"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:ganjiveeresh99@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/veeresha2444"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <br/><br/>
 
@@ -48,7 +40,7 @@ I enjoy building practical applications, understanding technical problems, analy
 
 My experience includes cybersecurity log analysis, AWS cloud deployment, backend development and data-driven applications.
 
-**Technical interests:**
+**Technical interests**
 - Java Full Stack Development
 - Spring Boot and Microservices
 - Software Testing and Quality Assurance
@@ -143,7 +135,6 @@ Computer Science graduate with knowledge of Python, Java, SQL and software testi
 `April 2026 – Present`
 
 **Responsibilities and learning**
-
 - Java programming and object-oriented programming.
 - MySQL and database operations.
 - Frontend development.
@@ -155,11 +146,7 @@ Computer Science graduate with knowledge of Python, Java, SQL and software testi
 
 `Java` `MySQL` `HTML` `CSS` `JavaScript` `Manual Testing`
 
-<br/>
-
-<a href="https://www.kodnest.com/">
-<img src="https://img.shields.io/badge/KODNEST-WEBSITE-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
+<a href="https://www.kodnest.com/"><img src="https://img.shields.io/badge/KODNEST-WEBSITE-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 
 </td>
 <td width="32%" valign="middle" align="center">
@@ -187,7 +174,6 @@ Computer Science graduate with knowledge of Python, Java, SQL and software testi
 `January 2023 – May 2023`
 
 **Responsibilities and learning**
-
 - Deployed backend applications on AWS EC2.
 - Used Amazon S3 for file storage.
 - Learned cloud deployment fundamentals.
@@ -201,7 +187,7 @@ Computer Science graduate with knowledge of Python, Java, SQL and software testi
 </td>
 <td width="32%" valign="middle" align="center">
 
-<img width="100%" src="https://miro.medium.com/v2/resize%3Afit%3A1200/1%2AE0Ims05fJQ88ub2dfy_UwA.png" alt="AWS IAM cloud security architecture"/>
+<img width="100%" src="https://miro.medium.com/v2/resize:fit:1200/1*E0Ims05fJQ88ub2dfy_UwA.png" alt="AWS cloud infrastructure"/>
 
 <sub>AWS Cloud Infrastructure</sub>
 
@@ -224,7 +210,6 @@ Computer Science graduate with knowledge of Python, Java, SQL and software testi
 `January 2026 – May 2026`
 
 **Responsibilities and achievements**
-
 - Developed a Python-based malware detection system.
 - Analyzed 500+ Sysmon events daily to identify suspicious activities.
 - Created 12+ detection rules for PowerShell abuse, MSHTA execution and Rundll32 misuse.
@@ -238,7 +223,7 @@ Computer Science graduate with knowledge of Python, Java, SQL and software testi
 </td>
 <td width="32%" valign="middle" align="center">
 
-<img width="100%" src="https://www.fortinet.com/blog/security-operations/fortinet-expands-managed-socaas-accessible-cyber-defense-for-every-organization/_jcr_content/root/responsivegrid/image.img.png/1762871453258/socaas-forticloud-portal.png" alt="Cybersecurity SOC monitoring dashboard"/>
+<img width="100%" src="https://www.fortinet.com/content/dam/fortinet/images/cybersecurity/soc-as-a-service/soc-as-a-service.png" alt="Cybersecurity operations center"/>
 
 <sub>Cybersecurity Monitoring</sub>
 
@@ -275,7 +260,6 @@ Computer Science graduate with knowledge of Python, Java, SQL and software testi
 Developed an employee management system with CRUD operations, salary policies and department analytics using Spring Boot and React.
 
 **IMPLEMENTATION**
-
 - Built REST APIs using Spring Boot.
 - Integrated Hibernate/JPA, JDBC and MySQL.
 - Applied OOP and polymorphism for database and salary management.
@@ -286,16 +270,12 @@ Developed an employee management system with CRUD operations, salary policies an
 
 `React → REST API → Spring Boot → Hibernate → MySQL`
 
-<br/>
-
-<a href="https://github.com/veeresha2444/Nexora-HR-Employee-Management-Workforce-Analytics-System">
-<img src="https://img.shields.io/badge/VIEW_PROJECT_SOURCE-06B6D4?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://github.com/veeresha2444/Nexora-HR-Employee-Management-Workforce-Analytics-System"><img src="https://img.shields.io/badge/VIEW_PROJECT_SOURCE-06B6D4?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 <td width="32%" valign="middle" align="center">
 
-<img width="100%" src="https://media.licdn.com/dms/image/v2/D5622AQH9qB7ZTd09jA/feedshare-shrink_800/B56ZhD2.dRHMAg-/0/1753485142806?e=2147483647&t=kvYAyuuoyUWN5frwWYZpBcBd0wNqJxRFX8Q9_6YPD2c&v=beta" alt="Employee management and HR analytics dashboard"/>
+<img width="100%" src="https://cdn.sejutacita.id/dealls-blog-cms/software_hris_indonesia_c04d66cb32.webp" alt="Employee management and HR analytics dashboard"/>
 
 <sub>Employee Analytics Dashboard</sub>
 
@@ -324,7 +304,6 @@ Built an NLP translation platform for endangered languages using mBART and Flask
 The project focuses on supporting low-resource Indian languages, including **Konkani and Lambani**.
 
 **IMPLEMENTATION**
-
 - Implemented text preprocessing and tokenization.
 - Used mBART for multilingual translation.
 - Used BERT for language representations.
@@ -340,16 +319,12 @@ The project focuses on supporting low-resource Indian languages, including **Kon
 | Translation Accuracy | 88% |
 | Backend Uptime | 99.2% |
 
-<br/>
-
-<a href="https://echoes-of-vanishing-voices-reviving.onrender.com/">
-<img src="https://img.shields.io/badge/OPEN_LIVE_APPLICATION-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
+<a href="https://echoes-of-vanishing-voices-reviving.onrender.com/"><img src="https://img.shields.io/badge/OPEN_LIVE_APPLICATION-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 
 </td>
 <td width="32%" valign="middle" align="center">
 
-<img width="100%" src="https://www.avvenire.it/_ipx/s_1536x864/https%3A/avv-naxos-prod-cdn.azureedge.net/avvenire/stories/2025/12/17/1920x1080/d581cdba-7114-4fc4-9824-3f81ee684936.jpeg" alt="AI-powered multilingual language translation"/>
+<img width="100%" src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80" alt="Artificial intelligence and language technology"/>
 
 <sub>AI Multilingual Translation</sub>
 
@@ -376,7 +351,6 @@ The project focuses on supporting low-resource Indian languages, including **Kon
 Developed a Python-based malware detection system using Sysmon logs to monitor PowerShell, DNS, network and process activities.
 
 **IMPLEMENTATION**
-
 - Collected and analyzed Sysmon events.
 - Monitored suspicious PowerShell activities.
 - Examined DNS and network-related events.
@@ -392,7 +366,7 @@ Developed a Python-based malware detection system using Sysmon logs to monitor P
 </td>
 <td width="32%" valign="middle" align="center">
 
-<img width="100%" src="https://images.squarespace-cdn.com/content/v1/6775d65e32ef611abf06b905/1735778316370-M4LRP7S8GO9GW1K32QOY/FortiNDR-Attack-Scenario-Fileless-2.png" alt="Fileless malware detection and threat analysis"/>
+<img width="100%" src="https://www.zonamovilidad.es/fotos/2/sophos-ciso-advantage-bb36dc3e903e.jpg" alt="Cybersecurity threat detection"/>
 
 <sub>Fileless Malware Analysis</sub>
 
@@ -419,7 +393,6 @@ Developed a Python-based malware detection system using Sysmon logs to monitor P
 Built an observability platform for distributed services to track API metrics and logs in real time from one dashboard.
 
 **IMPLEMENTATION**
-
 - Built an application monitoring environment using Docker.
 - Sent logs through an Apache Kafka pipeline.
 - Stored logs in Loki.
@@ -431,16 +404,12 @@ Built an observability platform for distributed services to track API metrics an
 
 `Application → Kafka → Loki / Prometheus → Grafana`
 
-<br/>
-
-<a href="https://github.com/veeresha2444/Application-Monitoring-Dashboard">
-<img src="https://img.shields.io/badge/VIEW_GITHUB_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://github.com/veeresha2444/Application-Monitoring-Dashboard"><img src="https://img.shields.io/badge/VIEW_GITHUB_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 <td width="32%" valign="middle" align="center">
 
-<img width="100%" src="https://grafana.com/static/assets/img/blog/spring-boot-grafana-cloud-dashboard-hello-observability-app.png" alt="Grafana application observability dashboard"/>
+<img width="100%" src="https://grafana.com/media/home/diagram/data-visualization-v3.png" alt="Grafana monitoring dashboard"/>
 
 <sub>Application Monitoring Dashboard</sub>
 
@@ -467,7 +436,6 @@ Built an observability platform for distributed services to track API metrics an
 Developed a cloud-based medicine inventory application to manage stock, suppliers and inventory analytics.
 
 **IMPLEMENTATION**
-
 - Medicine inventory management.
 - Supplier and purchase management.
 - MySQL database integration.
@@ -476,16 +444,12 @@ Developed a cloud-based medicine inventory application to manage stock, supplier
 - Inventory analytics dashboard.
 - Cloud-hosted application deployment.
 
-<br/>
-
-<a href="https://medicine-supplies.streamlit.app/">
-<img src="https://img.shields.io/badge/OPEN_LIVE_PROJECT-16A34A?style=for-the-badge&logo=streamlit&logoColor=white"/>
-</a>
+<a href="https://medicine-supplies.streamlit.app/"><img src="https://img.shields.io/badge/OPEN_LIVE_PROJECT-16A34A?style=for-the-badge&logo=streamlit&logoColor=white"/></a>
 
 </td>
 <td width="32%" valign="middle" align="center">
 
-<img width="100%" src="https://cdn.dribbble.com/userupload/47838890/file/dedeb8b3507beef84763aac8ce1ad4a7.png?resize=752x&vertical=center" alt="Medicine inventory and pharmacy management dashboard"/>
+<img width="100%" src="https://mir-s3-cdn-cf.behance.net/project_modules/max_3840_webp/99928a245957763.69b93118edc4f.png" alt="Medicine inventory management dashboard"/>
 
 <sub>Medicine Inventory Dashboard</sub>
 
@@ -512,7 +476,6 @@ Developed a cloud-based medicine inventory application to manage stock, supplier
 Developed an online shopping management application using Java and Hibernate for structured data management.
 
 **IMPLEMENTATION**
-
 - Java 17 application development.
 - Hibernate ORM integration.
 - MySQL database operations.
@@ -521,16 +484,12 @@ Developed an online shopping management application using Java and Hibernate for
 - Transaction management and rollback.
 - Maven dependency management.
 
-<br/>
-
-<a href="https://github.com/veeresha2444/online-shopping">
-<img src="https://img.shields.io/badge/VIEW_GITHUB_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://github.com/veeresha2444/online-shopping"><img src="https://img.shields.io/badge/VIEW_GITHUB_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 <td width="32%" valign="middle" align="center">
 
-<img width="100%" src="https://cdn.dribbble.com/userupload/46466940/file/6670ca342adf0f9f414897e0bce1701c.png?resize=1600x1200" alt="Online shopping and e-commerce management dashboard"/>
+<img width="100%" src="https://cdn.dribbble.com/userupload/46537726/file/d19f9a676c561434bdf287f11cc6e29c.png?resize=900x&vertical=center" alt="Online shopping management dashboard"/>
 
 <sub>E-Commerce Management Dashboard</sub>
 
@@ -551,52 +510,42 @@ Developed an online shopping management application using Java and Hibernate for
 ### PROGRAMMING LANGUAGES
 
 <div align="center">
-
 <img src="https://skillicons.dev/icons?i=java,python,javascript&theme=dark"/>
+</div>
 
 `OOPs` `DSA` `Python` `Java`
-
-</div>
 
 ### FRONTEND DEVELOPMENT
 
 <div align="center">
-
 <img src="https://skillicons.dev/icons?i=html,css,js,react,redux,vite&theme=dark"/>
+</div>
 
 `HTML` `CSS` `JavaScript` `React.js`
-
-</div>
 
 ### BACKEND DEVELOPMENT
 
 <div align="center">
-
 <img src="https://skillicons.dev/icons?i=spring,hibernate,maven,nodejs,flask&theme=dark"/>
+</div>
 
 `Spring Boot` `JDBC` `Hibernate` `Microservices`
-
-</div>
 
 ### DATABASE TECHNOLOGIES
 
 <div align="center">
-
 <img src="https://skillicons.dev/icons?i=mysql&theme=dark"/>
+</div>
 
 `MySQL`
-
-</div>
 
 ### CLOUD & DEVOPS
 
 <div align="center">
-
 <img src="https://skillicons.dev/icons?i=aws,docker,kafka,prometheus,grafana&theme=dark"/>
+</div>
 
 `AWS` `Docker` `Kafka` `Prometheus` `Grafana` `Loki`
-
-</div>
 
 ### SOFTWARE TESTING & QA
 
@@ -747,11 +696,13 @@ Developed an online shopping management application using Java and Hibernate for
 
 # ✦ 11 — CONTRIBUTION GRAPH
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=veeresha2444&bg_color=020617&color=22D3EE&line=8B5CF6&point=FFFFFF&area=true&hide_border=true"/>
+<img src="https://ghchart.rshah.org/06B6D4/veeresha2444" alt="Veeresha's GitHub contribution graph" width="100%"/>
 
-### GITHUB TROPHIES
+<br/><br/>
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=veeresha2444&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1"/>
+### GITHUB PROFILE SUMMARY
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=veeresha2444&theme=tokyonight" alt="GitHub profile summary card" width="100%"/>
 
 </div>
 
@@ -781,21 +732,10 @@ I am open to connecting with developers, recruiters and technology professionals
 
 <br/>
 
-<a href="https://github.com/veeresha2444">
-<img src="https://img.shields.io/badge/GITHUB-EXPLORE_MY_CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/veereshaganji">
-<img src="https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://veeresha2444.github.io/">
-<img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE_MY_WORK-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-<a href="mailto:ganjiveeresh99@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-SEND_MESSAGE-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<a href="https://github.com/veeresha2444"><img src="https://img.shields.io/badge/GITHUB-EXPLORE_MY_CODE-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://linkedin.com/in/veereshaganji"><img src="https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://veeresha2444.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE_MY_WORK-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<a href="mailto:ganjiveeresh99@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SEND_MESSAGE-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 <br/><br/>
 
