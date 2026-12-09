@@ -1,30 +1,30 @@
-<!-- ============ HEADER BANNER ============ -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0e75b6,50:36BCF7,100:7b61ff&height=260&section=header&text=Veeresha%20Ganji&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Java%20Full%20Stack%20Developer%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Cloud&descAlignY=62&descSize=20" alt="Veeresha Ganji banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0e75b6,50:36BCF7,100:7b61ff&height=280&section=header&text=Veeresha%20Ganji&fontSize=66&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Java%20Full%20Stack%20Developer%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Cloud&descAlignY=62&descSize=20" alt="banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=760&height=50&lines=Hi+there!+I'm+Veeresha+%F0%9F%91%8B;I+build+Spring+Boot+%2B+React+applications;I+detect+malware+with+Python+%26+Sysmon+%F0%9F%9B%A1%EF%B8%8F;I+deploy+on+AWS+and+monitor+with+Grafana+%E2%98%81%EF%B8%8F;Open+to+Developer+%26+QA+roles+%F0%9F%9A%80" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=780&height=50&lines=Hi+there!+I'm+Veeresha+%F0%9F%91%8B;I+build+Spring+Boot+%2B+React+applications;I+detect+malware+with+Python+%26+Sysmon+%F0%9F%9B%A1%EF%B8%8F;I+deploy+on+AWS+and+monitor+with+Grafana+%E2%98%81%EF%B8%8F;Open+to+Developer+%26+QA+roles+%F0%9F%9A%80" alt="typing" />
 
-<br>
+<br><br>
 
+<a href="mailto:ganjiveeresh99@gmail.com"><img src="https://img.shields.io/badge/📧_Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://veeresha2444.github.io"><img src="https://img.shields.io/badge/🌐_Portfolio-36BCF7?style=for-the-badge&logoColor=white"/></a>
 <a href="https://linkedin.com/in/veereshaganji"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:ganjiveeresh99@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/veeresha2444"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <br><br>
 
 <img src="https://komarev.com/ghpvc/?username=veeresha2444&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/veeresha2444?style=for-the-badge&color=36BCF7" />
-<img src="https://img.shields.io/github/stars/veeresha2444?style=for-the-badge&color=7b61ff" />
 <img src="https://img.shields.io/badge/Open%20to-Work-2ea44f?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Location-Bengaluru-7b61ff?style=for-the-badge" />
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<br>
 
-<!-- ============ ABOUT ============ -->
-## 👨‍💻 About Me
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=70&section=header&text=👨‍💻%20About%20Me&fontSize=30&fontColor=ffffff" />
+</div>
+
+<br>
 
 <table>
 <tr>
@@ -58,53 +58,49 @@ public class Veeresha {
 
 - 🎓 Computer Science graduate, 2026
 - 💻 Training in **Java full stack and testing**
-- 🔐 Built a detector for **500+ Sysmon events/day**
-- ☁️ Deployed backends on **AWS EC2 + S3**
+- 🔐 Built a detector for **500+ Sysmon events a day**
+- ☁️ Deployed backends on **AWS EC2 and S3**
 - 🧪 Interested in **QA and defect reporting**
-- 📍 Based in **Bengaluru**
+- 🗄️ Works with **Spring Boot, Hibernate, JDBC, MySQL**
+- 📍 Based in **Bengaluru, India**
 
 </td>
 </tr>
 </table>
 
----
-
-## 🏅 Highlights
+<br>
 
 <div align="center">
-
-| 🛡️ **96%** | ⚡ **100%** | 🗣️ **99.2%** | 🧩 **12+** |
-|:---:|:---:|:---:|:---:|
-| Malware model accuracy | Detection in attack simulations | Backend uptime on Render | Detection rules written |
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=70&section=header&text=🏅%20Highlights&fontSize=30&fontColor=ffffff" />
 </div>
 
----
-
-## 🚀 Featured Projects
+<br>
 
 <div align="center">
 
-<a href="https://github.com/veeresha2444/Nexora-HR-Employee-Management-Workforce-Analytics-System">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=veeresha2444&repo=Nexora-HR-Employee-Management-Workforce-Analytics-System&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/veeresha2444/Application-Monitoring-Dashboard">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=veeresha2444&repo=Application-Monitoring-Dashboard&theme=tokyonight&hide_border=true" />
-</a>
-
-<a href="https://github.com/veeresha2444/online-shopping">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=veeresha2444&repo=online-shopping&theme=tokyonight&hide_border=true" />
-</a>
+| 🛡️ **96%** | ⚡ **100%** | 🗣️ **99.2%** | 🧩 **12+** | 📊 **500+** |
+|:---:|:---:|:---:|:---:|:---:|
+| Malware model accuracy | Detection in attack simulations | Backend uptime on Render | Detection rules written | Sysmon events analysed daily |
 
 </div>
 
 <br>
 
-<details open>
-<summary><b>👥 Nexora HR: Employee Management & Workforce Analytics</b></summary>
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=70&section=header&text=🚀%20Featured%20Projects&fontSize=30&fontColor=ffffff" />
+</div>
+
 <br>
 
-Full stack app with employee and department CRUD, **salary policies for Full-Time, Contract and Intern** staff (OOP + polymorphism), REST APIs with global exception handling, and a React dashboard with department analytics.
+### 👥 Nexora HR: Employee Management & Workforce Analytics System
+
+> A full stack application for employee management, salary calculation and department analytics.
+
+- 👤 CRUD operations for employees and departments
+- 💰 Salary policies for **Full-Time, Contract and Intern** staff, built with OOP and polymorphism
+- 🔌 REST APIs with Hibernate/JPA, JDBC and MySQL, plus global exception handling
+- 📊 React interface for employee operations and a department analytics dashboard
+- 🐳 Docker Compose setup
 
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
 <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
@@ -113,13 +109,18 @@ Full stack app with employee and department CRUD, **salary policies for Full-Tim
 <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
 
-</details>
+<br><br>
 
-<details>
-<summary><b>📡 Application Monitoring & Observability Dashboard</b></summary>
-<br>
+---
 
-Tracks API metrics and logs of distributed services in real time. Logs flow **Kafka → Loki**, and **Prometheus** metrics (latency, throughput, error rate) are visualised in **Grafana**.
+### 📡 Application Monitoring & Observability Dashboard
+
+> An observability platform that tracks API metrics and logs of distributed services in real time from one dashboard.
+
+- 📨 Logs travel through an **Apache Kafka** pipeline into **Loki**
+- 📈 **Prometheus** metrics for latency, throughput and error rate
+- 📊 Everything visualised in **Grafana**
+- 🐳 Containerised with Docker
 
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
@@ -127,37 +128,53 @@ Tracks API metrics and logs of distributed services in real time. Logs flow **Ka
 <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
 
-</details>
+<br><br>
 
-<details>
-<summary><b>🛡️ Fileless Malware & Living-off-the-Land Attack Detection</b></summary>
-<br>
+---
 
-Python system using **Sysmon logs** to monitor PowerShell, DNS, network and process activity. A **Random Forest** model reaches **96% accuracy**, with command-line threat output.
+### 🛡️ Fileless Malware & Living-off-the-Land Attack Detection
+
+> A Python-based detection system that reads Sysmon logs to catch attacks that leave no files behind.
+
+- 🔍 Monitors **PowerShell, DNS, network and process** activity
+- 🌲 **Random Forest** model with **96% accuracy**
+- 💻 Command-line output for threat detection and behavioural analysis
+- 📏 12+ rules for PowerShell abuse, MSHTA execution and Rundll32 misuse, tested with attack simulations
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
 <img src="https://img.shields.io/badge/Sysmon-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
 
-</details>
+<br><br>
 
-<details>
-<summary><b>🗣️ Echoes of Vanishing Voices: AI Language Translation</b></summary>
-<br>
+---
 
-NLP translation platform for endangered languages using **mBART** and **Flask REST APIs**. **4.25 BLEU**, **88% accuracy**, **99.2% uptime** on Render.
+### 🗣️ Echoes of Vanishing Voices: AI Language Translation Platform
+
+> An NLP platform that translates endangered languages.
+
+- 🤖 **mBART** translation behind **Flask REST APIs** with JSON responses
+- ✂️ Text preprocessing, tokenization and translation inference
+- 🎯 **4.25 BLEU score** and **88% translation accuracy**
+- ☁️ **99.2% backend uptime** on Render
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
 <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/NLTK-154F5B?style=for-the-badge"/>
 
-</details>
+<br><br>
 
-<details>
-<summary><b>💊 Medicine Supply Management System</b></summary>
-<br>
+---
 
-Manages medicines, suppliers, customers and purchase orders with Flask APIs and MySQL.
+### 💊 Medicine Supply Management System
+
+> A database-driven application for medicines, suppliers, customers and purchase orders.
+
+- 💊 Medicine and product management
+- 🏢 Supplier and customer management
+- 🧾 Purchase order management
+- 🔌 Flask backend APIs with MySQL integration
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
@@ -165,108 +182,138 @@ Manages medicines, suppliers, customers and purchase orders with Flask APIs and 
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 
-</details>
+<br><br>
 
-<details>
-<summary><b>🛒 Online Shopping Management System</b></summary>
-<br>
+---
 
-Console app demonstrating **One-to-One, One-to-Many and Many-to-Many** Hibernate mappings with the DAO pattern and transaction rollback.
+### 🛒 Online Shopping Management System
+
+> A console application built to demonstrate every major Hibernate relationship mapping.
+
+- 👤 Customers with profiles and multiple addresses
+- 📦 Products with stock, and orders that hold multiple products
+- 💳 Payments by UPI, Card or Cash
+- 🧩 **One-to-One, One-to-Many / Many-to-One and Many-to-Many** mappings
+- 🔁 DAO pattern with transactions that roll back on error
 
 <img src="https://img.shields.io/badge/Java_17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
 <img src="https://img.shields.io/badge/Hibernate_6-59666C?style=for-the-badge&logo=hibernate&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white"/>
 
-</details>
+<br><br>
 
----
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=70&section=header&text=🧰%20Tech%20Stack&fontSize=30&fontColor=ffffff" />
+</div>
 
-## 🧰 Tech Stack
+<br>
 
 <div align="center">
 
+**Languages & Backend**
+
 <img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,python,flask,nodejs,js&perline=8" />
-<br>
-<img src="https://skillicons.dev/icons?i=react,redux,vite,html,css,mysql,aws,docker&perline=8" />
-<br>
-<img src="https://skillicons.dev/icons?i=kafka,prometheus,grafana,git,github,postman,vscode,linux&perline=8" />
 
-<br><br>
+**Frontend & Database**
 
-![Testing](https://img.shields.io/badge/Manual%20Testing-ff6f61?style=flat-square)
-![Functional](https://img.shields.io/badge/Functional%20Testing-ff6f61?style=flat-square)
-![Test Cases](https://img.shields.io/badge/Test%20Case%20Design-ff6f61?style=flat-square)
-![Defects](https://img.shields.io/badge/Defect%20Identification-ff6f61?style=flat-square)
-![DSA](https://img.shields.io/badge/DSA-7b61ff?style=flat-square)
-![OOP](https://img.shields.io/badge/OOP-7b61ff?style=flat-square)
-![Microservices](https://img.shields.io/badge/Microservices-7b61ff?style=flat-square)
-![JDBC](https://img.shields.io/badge/JDBC-7b61ff?style=flat-square)
+<img src="https://skillicons.dev/icons?i=react,redux,vite,html,css,mysql&perline=8" />
+
+**Cloud, DevOps & Tools**
+
+<img src="https://skillicons.dev/icons?i=aws,docker,kafka,prometheus,grafana,git,github,postman,vscode,linux&perline=10" />
+
+**Testing & Core CS**
+
+![Manual Testing](https://img.shields.io/badge/Manual%20Testing-ff6f61?style=for-the-badge)
+![Functional Testing](https://img.shields.io/badge/Functional%20Testing-ff6f61?style=for-the-badge)
+![Test Case Design](https://img.shields.io/badge/Test%20Case%20Design-ff6f61?style=for-the-badge)
+![Defect Identification](https://img.shields.io/badge/Defect%20Identification-ff6f61?style=for-the-badge)
+![Automation Scripting](https://img.shields.io/badge/Automation%20Scripting-ff6f61?style=for-the-badge)
+
+![OOP](https://img.shields.io/badge/OOP-7b61ff?style=for-the-badge)
+![DSA](https://img.shields.io/badge/DSA-7b61ff?style=for-the-badge)
+![JDBC](https://img.shields.io/badge/JDBC-7b61ff?style=for-the-badge)
+![Microservices](https://img.shields.io/badge/Microservices-7b61ff?style=for-the-badge)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-7b61ff?style=for-the-badge)
 
 </div>
 
----
+<br>
 
-## 🧭 Experience
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=70&section=header&text=🧭%20Experience&fontSize=30&fontColor=ffffff" />
+</div>
 
-<table>
-<tr>
-<td width="33%" valign="top">
+<br>
 
-### 💻 Full Stack Training
-**Kodnest Technologies**
-*Apr 2026 – Present*
+### 💻 Full Stack Development Training
+**Kodnest Technologies, Bengaluru** · *Apr 2026 – Present*
 
-Java, MySQL, frontend development and manual testing through real-world projects.
+Learning Java, MySQL, frontend development and manual testing through hands-on exercises and real-world projects.
 
-</td>
-<td width="33%" valign="top">
+<br>
 
-### 🔐 Cybersecurity Intern
-**CCNCS, PES University**
-*Jan 2026 – May 2026*
+### 🔐 Cybersecurity Research Intern
+**CCNCS, PES University, Bengaluru** · *Jan 2026 – May 2026*
 
-Detection system for 500+ Sysmon events/day, 12+ rules, 100% detection in simulations.
+- Built a Python malware detection system analysing **500+ Sysmon events every day**
+- Created **12+ detection rules** for PowerShell abuse, MSHTA execution and Rundll32 misuse
+- Tested with attack simulations and reached **100% detection accuracy with zero false negatives**
 
-</td>
-<td width="33%" valign="top">
+<br>
 
-### ☁️ Cloud Intern (AWS)
-**Winsun Global Tech**
-*Jan 2023 – May 2023*
+### ☁️ Cloud Engineering Intern (AWS)
+**Winsun Global Tech, Bengaluru** · *Jan 2023 – May 2023*
 
-Deployed backends on EC2, used S3 storage, configured IAM permissions.
+- Deployed backend applications on **AWS EC2** and used **S3** for file storage
+- Learned cloud deployment, scalability and availability
+- Configured **IAM** permissions to manage access and improve security
 
-</td>
-</tr>
-</table>
+<br>
 
----
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=70&section=header&text=🎓%20Education&fontSize=30&fontColor=ffffff" />
+</div>
 
-## 🎓 Education
+<br>
+
+<div align="center">
 
 | 🎓 Qualification | 🏫 Institution | 📈 Score | 📅 Year |
 |---|---|:---:|:---:|
-| B.Tech, Computer Science and Engineering | PES University | CGPA 7.16 | 2026 |
+| B.Tech, Computer Science | PES University | CGPA 7.16 | 2026 |
 | Diploma, CSE | Government Polytechnic College | 87.1% | 2023 |
-| 10th Grade | Government High School, Betageri | 83.68% | 2019 |
+| 10th Grade | Government High School, Betageri | 83.7% | 2019 |
 
----
+</div>
 
-## 📊 GitHub Stats
+<br>
+
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=70&section=header&text=📊%20GitHub%20Stats&fontSize=30&fontColor=ffffff" />
+</div>
+
+<br>
 
 <div align="center">
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=veeresha2444&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=veeresha2444&layout=compact&theme=tokyonight&hide_border=true" />
 
+<br>
+
 <img src="https://streak-stats.demolab.com?user=veeresha2444&theme=tokyonight&hide_border=true" />
+
+<br>
 
 <img src="https://github-profile-trophy.vercel.app/?username=veeresha2444&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" />
 
+<br>
+
 <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=veeresha2444&theme=tokyo-night&hide_border=true&area=true" />
 
-<br>
+<br><br>
 
 🐍 **Contribution Snake**
 
@@ -274,30 +321,60 @@ Deployed backends on EC2, used S3 storage, configured IAM permissions.
 
 </div>
 
----
-
-## 🎯 Roadmap
-
-| Status | Goal |
-|:---:|---|
-| ✅ | Full stack project with Spring Boot and React |
-| ✅ | Hibernate ORM and entity relationships |
-| ✅ | AWS and cybersecurity internships |
-| 🔄 | Java, Spring Boot and Microservices |
-| 🔄 | Data Structures & Algorithms |
-| 🎯 | Contribute to open source |
-| 🎯 | Land a developer / QA role 🚀 |
-
----
+<br>
 
 <div align="center">
-
-### 💬 *"Learn → Build → Break → Debug → Improve → Repeat."*
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=70&section=header&text=🎯%20Learning%20%26%20Goals&fontSize=30&fontColor=ffffff" />
+</div>
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&lines=Thanks+for+visiting!+%F0%9F%99%8F;Let's+build+something+together+%F0%9F%9A%80;Star+%E2%AD%90+a+repo+if+you+like+it" />
+<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7b61ff,50:36BCF7,100:0e75b6&height=120&section=footer" />
+| Status | Goal |
+|:---:|---|
+| ✅ | Build a full stack project with Spring Boot and React |
+| ✅ | Learn Hibernate ORM and entity relationships |
+| ✅ | Complete AWS and cybersecurity internships |
+| 🔄 | Java, Spring Boot and Microservices |
+| 🔄 | Data Structures & Algorithms |
+| 🔄 | Software testing and automation |
+| 🎯 | Contribute to open source |
+| 🎯 | Land a developer or QA role 🚀 |
+
+</div>
+
+<br>
+
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=70&section=header&text=💡%20Developer%20Mindset&fontSize=30&fontColor=ffffff" />
+</div>
+
+<br>
+
+<div align="center">
+
+### *Learn → Build → Break → Debug → Improve → Repeat.*
+
+I believe real programming skills come from building things, making mistakes, debugging them, and understanding why the solution works.
+
+</div>
+
+<br>
+
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=70&section=header&text=📫%20Let's%20Connect&fontSize=30&fontColor=ffffff" />
+
+<br>
+
+<a href="mailto:ganjiveeresh99@gmail.com"><img src="https://img.shields.io/badge/📧_Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://veeresha2444.github.io"><img src="https://img.shields.io/badge/🌐_Portfolio-36BCF7?style=for-the-badge&logoColor=white"/></a>
+<a href="https://linkedin.com/in/veereshaganji"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+
+<br><br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&lines=Thanks+for+visiting!+%F0%9F%99%8F;Let's+build+something+together+%F0%9F%9A%80;Open+to+Developer+%26+QA+roles" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7b61ff,50:36BCF7,100:0e75b6&height=130&section=footer" />
 
 </div>
