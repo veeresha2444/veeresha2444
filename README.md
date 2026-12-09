@@ -1,24 +1,23 @@
-&#x20;\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:172554,70:4C1D95,100:0891B2&height=250&section=header&text=VEERESHA&fontSize=76&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descSize=17&descAlignY=60&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&color=0:020617,35:172554,70:4C1D95,100:0891B2\&height=250\&section=header\&text=VEERESHA\&fontSize=76\&fontColor=FFFFFF\&fontAlignY=38\&desc=SOFTWARE%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST\&descSize=17\&descAlignY=60\&animation=twinkling)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:172554,70:4C1D95,100:0891B2&height=250&section=header&text=VEERESHA&fontSize=76&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descSize=17&descAlignY=60&animation=twinkling" width="100%" />
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=800&color=22D3EE&center=true&vCenter=true&width=850&lines=Hey%2C+I](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=22\&duration=2500\&pause=800\&color=22D3EE\&center=true\&vCenter=true\&width=850\&lines=Hey%2C+I)'m+Veeresha+%F0%9F%91%8B;Java+Full+Stack+Developer+%E2%98%95;Building+Modern+Web+Applications+%F0%9F%92%BB;Exploring+Cloud+%26+Cybersecurity+%F0%9F%94%90;Turning+Ideas+Into+Real+Solutions+%F0%9F%9A%80" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=800&color=22D3EE&center=true&vCenter=true&width=850&lines=Hey%2C+I'm+Veeresha+%F0%9F%91%8B;Java+Full+Stack+Developer+%E2%98%95;Building+Modern+Web+Applications+%F0%9F%92%BB;Exploring+Cloud+%26+Cybersecurity+%F0%9F%94%90;Turning+Ideas+Into+Real+Solutions+%F0%9F%9A%80" />
 
-\<br/>
+<br/><br/>
 
-\<a href="[https://veeresha2444.github.io/](https://veeresha2444.github.io/)">\<img src="[https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black](https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge\&logo=googlechrome\&logoColor=black)" />\</a>
-\<a href="[https://linkedin.com/in/veereshaganji](https://linkedin.com/in/veereshaganji)">\<img src="[https://img.shields.io/badge/LINKEDIN-6366F1?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-6366F1?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a>
-\<a href="mailto\:ganjiveeresh99\@gmail.com">\<img src="[https://img.shields.io/badge/EMAIL-EC4899?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-EC4899?style=for-the-badge\&logo=gmail\&logoColor=white)" />\</a>
-\<a href="[https://github.com/veeresha2444](https://github.com/veeresha2444)">\<img src="[https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-111827?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
+<a href="https://veeresha2444.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black" /></a>
+<a href="https://linkedin.com/in/veereshaganji"><img src="https://img.shields.io/badge/LINKEDIN-6366F1?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:ganjiveeresh99@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EC4899?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/veeresha2444"><img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://komarev.com/ghpvc/?username=veeresha2444&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=veeresha2444\&style=for-the-badge\&color=0891b2\&label=PROFILE+VIEWS)" />
-\<img src="[https://img.shields.io/github/followers/veeresha2444?style=for-the-badge&color=7c3aed&label=FOLLOWERS](https://img.shields.io/github/followers/veeresha2444?style=for-the-badge\&color=7c3aed\&label=FOLLOWERS)" />
-\<img src="[https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-16A34A?style=for-the-badge](https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-16A34A?style=for-the-badge)" />
+<img src="https://komarev.com/ghpvc/?username=veeresha2444&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS" />
+<img src="https://img.shields.io/github/followers/veeresha2444?style=for-the-badge&color=7c3aed&label=FOLLOWERS" />
+<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-16A34A?style=for-the-badge" />
 
-\</div>
-
+</div>
 ---
 
 \<div align="center">
