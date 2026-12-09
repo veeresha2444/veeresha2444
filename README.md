@@ -1,20 +1,16 @@
 # 👋 Hi, I'm Veeresha!
 
-\<h3 align="center">Java Full Stack Developer | Software Testing | Cybersecurity | Cloud Computing\</h3>
+<h3 align="center">Java Full Stack Developer | Software Testing | Cybersecurity | Cloud Computing</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+Hibernate+%7C+React;Python+%7C+SQL+%7C+Cybersecurity;Software+Testing+%7C+Quality+Assurance;Building+Real-World+Projects+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=24\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=850\&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+Hibernate+%7C+React;Python+%7C+SQL+%7C+Cybersecurity;Software+Testing+%7C+Quality+Assurance;Building+Real-World+Projects+%F0%9F%9A%80)" alt="Typing SVG" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+Hibernate+%7C+React;Python+%7C+SQL+%7C+Cybersecurity;Software+Testing+%7C+Quality+Assurance;Building+Real-World+Projects+%F0%9F%9A%80" alt="Typing SVG" />
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/veeresha2444](https://github.com/veeresha2444)">
-&#x20;   \<img src="[https://komarev.com/ghpvc/?username=veeresha2444&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=veeresha2444\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/veeresha2444?tab=followers](https://github.com/veeresha2444?tab=followers)">
-&#x20;   \<img src="[https://img.shields.io/github/followers/veeresha2444?style=for-the-badge&color=blue](https://img.shields.io/github/followers/veeresha2444?style=for-the-badge\&color=blue)" />
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Location-Bengaluru%2C%20India-orange?style=for-the-badge](https://img.shields.io/badge/Location-Bengaluru%2C%20India-orange?style=for-the-badge)" />
-\</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=veeresha2444&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
+  <img src="https://img.shields.io/github/followers/veeresha2444?style=for-the-badge&color=blue" />
+  <img src="https://img.shields.io/badge/Location-Bengaluru%2C%20India-orange?style=for-the-badge" />
+</p>
 
 ---
 
@@ -32,19 +28,17 @@ I have practical experience in Java, Python, SQL, full-stack development, cybers
 - 📊 Interested in debugging, data analysis, defect identification and accurate reporting.
 - 📍 Bengaluru, Karnataka, India.
 
-**My Goal:** To contribute to real-world software projects and grow as a skilled IT professional.
-
-\<p align="center">
-&#x20; \<a href="[https://veeresha2444.github.io/](https://veeresha2444.github.io/)">
-&#x20;   \<img src="[https://img.shields.io/badge/🌐\_Portfolio-Visit_My_Website-36BCF7?style=for-the-badge](https://img.shields.io/badge/🌐_Portfolio-Visit_My_Website-36BCF7?style=for-the-badge)" />
-&#x20; \</a>
-&#x20; \<a href="[https://linkedin.com/in/veereshaganji](https://linkedin.com/in/veereshaganji)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:ganjiveeresh99\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://veeresha2444.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-36BCF7?style=for-the-badge&logo=githubpages" />
+  </a>
+  <a href="https://linkedin.com/in/veereshaganji">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:ganjiveeresh99@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail" />
+  </a>
+</p>
 
 ---
 
@@ -160,42 +154,49 @@ I have practical experience in Java, Python, SQL, full-stack development, cybers
 
 ### 💻 Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,javascript](https://skillicons.dev/icons?i=java,python,javascript)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python,javascript" />
+</p>
 
 ### 🌐 Frontend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,react,redux,vite](https://skillicons.dev/icons?i=html,css,js,react,redux,vite)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,redux,vite" />
+</p>
 
 ### ⚙️ Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=spring,hibernate,maven,nodejs,flask](https://skillicons.dev/icons?i=spring,hibernate,maven,nodejs,flask)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=spring,hibernate,maven,nodejs,flask" />
+</p>
 
 ### 🗄️ Database Technologies
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql" />
+</p>
 
 ### ☁️ Cloud, DevOps & Monitoring
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=aws,docker,kafka,prometheus,grafana](https://skillicons.dev/icons?i=aws,docker,kafka,prometheus,grafana)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,docker,kafka,prometheus,grafana" />
+</p>
 
 ### 🛠️ Development Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman](https://skillicons.dev/icons?i=git,github,vscode,postman)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+</p>
 
 ### 🧪 Software Testing & QA
 
-- Manual Testing
-- Functional Testing
+<p>
+  <img src="https://img.shields.io/badge/Manual_Testing-2E86C1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Functional_Testing-27AE60?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Test_Case_Design-8E44AD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Defect_Reporting-E67E22?style=for-the-badge" />
+</p>
+
 - Test Case Design
 - Test Scenario Identification
 - Defect Identification and Reporting
@@ -217,11 +218,11 @@ I have practical experience in Java, Python, SQL, full-stack development, cybers
 
 ## 🎓 Education
 
-| Qualification              | Institution                      | Result     | Year |
-| -------------------------- | -------------------------------- | ---------- | ---- |
-| B.Tech – Computer Science  | PES University                   | CGPA: 7.16 | 2026 |
-| Diploma – Computer Science | Government Polytechnic College   | 87.1%      | 2023 |
-| SSLC                       | Government High School, Betageri | 83.7%      | 2019 |
+| Qualification | Institution | Result | Year |
+|---|---|---|---|
+| B.Tech – Computer Science | PES University | CGPA: 7.16 | 2026 |
+| Diploma – Computer Science | Government Polytechnic College | 87.1% | 2023 |
+| SSLC | Government High School, Betageri | 83.7% | 2019 |
 
 ---
 
@@ -236,23 +237,35 @@ I have practical experience in Java, Python, SQL, full-stack development, cybers
 
 ## 📊 GitHub Analytics
 
-\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=veeresha2444&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=veeresha2444\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />   \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=veeresha2444&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=veeresha2444\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=veeresha2444&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=veeresha2444&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-\<p align="center">   \<img width="90%" src="[https://streak-stats.demolab.com?user=veeresha2444&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=veeresha2444\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img width="90%" src="https://streak-stats.demolab.com?user=veeresha2444&theme=tokyonight&hide_border=true" />
+</p>
 
-\<p align="center">
-&#x20; \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=veeresha2444&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=veeresha2444\&theme=tokyo-night\&hide_border=true\&area=true)" />
-\</p>
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=veeresha2444&theme=tokyo-night&hide_border=true&area=true" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/veeresha2444/veeresha2444/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/veeresha2444/veeresha2444/output/github-contribution-grid-snake.svg)" alt="GitHub Contribution Snake" />
-\</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/veeresha2444/veeresha2444/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+</p>
 
 ---
 
 ## 📚 Currently Learning
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Java-Advanced-orange?style=flat-square&logo=openjdk](https://img.shields.io/badge/Java-Advanced-orange?style=flat-square\&logo=openjdk)" />   \<img src="[https://img.shields.io/badge/Spring_Boot-Learning-6DB33F?style=flat-square&logo=springboot](https://img.shields.io/badge/Spring_Boot-Learning-6DB33F?style=flat-square\&logo=springboot)" />   \<img src="[https://img.shields.io/badge/React-Learning-61DAFB?style=flat-square&logo=react](https://img.shields.io/badge/React-Learning-61DAFB?style=flat-square\&logo=react)" />   \<img src="[https://img.shields.io/badge/SQL-Practice-blue?style=flat-square&logo=mysql](https://img.shields.io/badge/SQL-Practice-blue?style=flat-square\&logo=mysql)" />   \<img src="[https://img.shields.io/badge/DSA-Practice-red?style=flat-square](https://img.shields.io/badge/DSA-Practice-red?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Software_Testing-Learning-purple?style=flat-square](https://img.shields.io/badge/Software_Testing-Learning-purple?style=flat-square)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-Advanced-orange?style=flat-square&logo=openjdk" />
+  <img src="https://img.shields.io/badge/Spring_Boot-Learning-6DB33F?style=flat-square&logo=springboot" />
+  <img src="https://img.shields.io/badge/React-Learning-61DAFB?style=flat-square&logo=react" />
+  <img src="https://img.shields.io/badge/SQL-Practice-blue?style=flat-square&logo=mysql" />
+  <img src="https://img.shields.io/badge/DSA-Practice-red?style=flat-square" />
+  <img src="https://img.shields.io/badge/Software_Testing-Learning-purple?style=flat-square" />
+</p>
 
 - Strengthening Java and Spring Boot development.
 - Practicing DSA and problem-solving.
@@ -278,31 +291,31 @@ I have practical experience in Java, Python, SQL, full-stack development, cybers
 
 ## 💡 My Developer Mindset
 
-\<p align="center">
-&#x20; \<h3 align="center">Learn → Build → Test → Debug → Improve → Repeat 🚀\</h3>
-\</p>
+<h3 align="center">Learn → Build → Test → Debug → Improve → Repeat 🚀</h3>
 
-I believe consistent learning, practical experience and problem-solving are the keys to becoming a better engineer.
+<p align="center">
+  I believe consistent learning, practical experience and problem-solving are the keys to becoming a better engineer.
+</p>
 
 ---
 
 ## 📫 Let's Connect!
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/veeresha2444](https://github.com/veeresha2444)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://linkedin.com/in/veereshaganji](https://linkedin.com/in/veereshaganji)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://veeresha2444.github.io/](https://veeresha2444.github.io/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge&logo=githubpages&logoColor=white](https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge\&logo=githubpages\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:ganjiveeresh99\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/veeresha2444">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/veereshaganji">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://veeresha2444.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge&logo=githubpages&logoColor=white" />
+  </a>
+  <a href="mailto:ganjiveeresh99@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my profile! Feel free to explore my repositories.
-\</p>
+<p align="center">
+  ⭐ Thanks for visiting my profile! Feel free to explore my repositories.
+</p>
