@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Veeresha
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Java+Developer+%7C+Full+Stack+Developer;DSA+%7C+Problem+Solver;React+%7C+Java+%7C+Python;Backend+%7C+SQL+%7C+AWS;Building+Projects+%26+Learning+Every+Day+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+Hibernate+%7C+React;Cybersecurity+%7C+Cloud+%7C+Testing;Building+Projects+%26+Learning+Every+Day+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -17,52 +17,137 @@
 
 ## 🚀 About Me
 
-I'm an aspiring **Software Developer** focused on building practical applications and improving my problem-solving skills.
+Computer Science graduate (B.Tech, PES University, 2026) with knowledge of **Java, Python, SQL and software testing**. I have built data-driven applications and analysed security logs to detect suspicious activity. I like debugging, accurate reporting and attention to detail.
 
-* 💻 Focused on **Java & Full Stack Development**
-* 🧠 Practicing **Data Structures & Algorithms**
-* ⚛️ Learning and building applications with **React**
-* 🔙 Interested in **Backend Development**
-* 🗄️ Working with **MySQL & SQL**
-* ☁️ Exploring **AWS Cloud**
-* 🔐 Interested in **Cybersecurity**
-* 🛠️ Love debugging, solving problems and building projects
-* 🎯 Preparing for software development opportunities
+* 💻 Currently in **Full Stack Development Training** at Kodnest Technologies (Java, MySQL, frontend, manual testing)
+* 🔐 Former **Cybersecurity Research Intern** at CCNCS, PES University
+* ☁️ Former **Cloud Engineering Intern (AWS)** at Winsun Global Tech
+* 🗄️ Working with **Spring Boot, Hibernate, JDBC and MySQL**
+* 🧪 Interested in **QA, functional testing and defect reporting**
 * 📍 Bengaluru, India
+
+📫 **Portfolio:** [veeresha2444.github.io](https://veeresha2444.github.io) · **LinkedIn:** [linkedin.com/in/veereshaganji](https://linkedin.com/in/veereshaganji)
 
 ---
 
-## 🧑‍💻 My Tech Stack
+# 💼 Featured Projects
 
-### 💻 Programming Languages
+## 👥 Nexora HR: Employee Management & Workforce Analytics System
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,javascript,sql" />
-</p>
+A full stack application for employee management, salary calculation and department analytics.
 
-### 🌐 Frontend Development
+**Tech:** `Java` `Spring Boot` `Hibernate/JPA` `JDBC` `MySQL` `React` `Docker`
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,redux" />
-</p>
+* CRUD operations for employees and departments
+* Salary policies for Full-Time, Contract and Intern employees, built with OOP and polymorphism
+* REST APIs with global exception handling
+* React interface for employee operations and a dashboard with department analytics
 
-### ⚙️ Backend Development
+🔗 [View Repository](https://github.com/veeresha2444/Nexora-HR-Employee-Management-Workforce-Analytics-System)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,python,flask" />
-</p>
+---
+
+## 📡 Application Monitoring & Observability Dashboard
+
+An observability platform that tracks API metrics and logs of distributed services in real time from a single dashboard.
+
+**Tech:** `Node.js` `Docker` `Kafka` `Prometheus` `Grafana` `Loki`
+
+* Logs flow through an **Apache Kafka** pipeline and are stored in **Loki**
+* **Prometheus** metrics for latency, throughput and error rates, displayed in **Grafana**
+
+🔗 [View Repository](https://github.com/veeresha2444/Application-Monitoring-Dashboard)
+
+---
+
+## 🛡️ Fileless Malware & Living-off-the-Land Attack Detection
+
+A Python-based detection system that uses Sysmon logs to monitor PowerShell, DNS, network and process activity.
+
+**Tech:** `Python` `Sysmon` `Machine Learning` `Random Forest`
+
+* Random Forest model with **96% accuracy**
+* Command-line output for threat detection and behavioural analysis
+* Built during my cybersecurity research internship: 12+ detection rules for PowerShell abuse, MSHTA execution and Rundll32 misuse, tested with attack simulations
+
+---
+
+## 🗣️ Echoes of Vanishing Voices: AI Language Translation Platform
+
+An NLP translation platform for endangered languages.
+
+**Tech:** `Python` `Flask` `mBART` `BERT` `NLTK`
+
+* Text preprocessing, tokenization and translation inference through Flask REST APIs with JSON responses
+* **4.25 BLEU score**, **88% translation accuracy**, **99.2% backend uptime** on Render
+
+---
+
+## 💊 Medicine Supply Management System
+
+A database-driven application to manage medicines, suppliers, customers and purchase orders.
+
+**Tech:** `Python` `Flask` `MySQL` `HTML` `CSS`
+
+* Medicine, supplier, customer and product management
+* Purchase order management
+* MySQL database integration with backend API integration
+
+---
+
+## 🛒 Online Shopping Management System
+
+A console-based application built to demonstrate all major Hibernate relationship mappings.
+
+**Tech:** `Java 17` `Hibernate 6` `MySQL` `Maven` `JPA`
+
+* Customers with profiles and multiple addresses, products with stock, orders with multiple products, and payments
+* DAO pattern with transactions and rollback
+* One-to-One, One-to-Many / Many-to-One and Many-to-Many mappings
+
+🔗 [View Repository](https://github.com/veeresha2444/online-shopping)
+
+---
+
+# 🧑‍💻 My Tech Stack
+
+### 💻 Languages
+<p><img src="https://skillicons.dev/icons?i=java,python,javascript,sql" /></p>
+
+### 🌐 Frontend
+<p><img src="https://skillicons.dev/icons?i=html,css,js,react,redux,vite" /></p>
+
+### ⚙️ Backend
+<p><img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,nodejs,python,flask" /></p>
 
 ### 🗄️ Database
+<p><img src="https://skillicons.dev/icons?i=mysql" /></p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql" />
-</p>
+### ☁️ Cloud, DevOps & Tools
+<p><img src="https://skillicons.dev/icons?i=aws,docker,kafka,prometheus,grafana,git,github,vscode,postman" /></p>
 
-### ☁️ Cloud & Tools
+**Also:** OOPs · DSA · JDBC · Microservices · Manual Testing · Functional Testing · Test Case Design · Defect Identification · Automation Scripting
 
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,git,github,vscode,postman" />
-</p>
+---
+
+# 🧭 Experience
+
+| Role | Company | Period |
+|---|---|---|
+| Full Stack Development Training | Kodnest Technologies, Bengaluru | Apr 2026 – Present |
+| Cybersecurity Research Intern | CCNCS, PES University, Bengaluru | Jan 2026 – May 2026 |
+| Cloud Engineering Intern (AWS) | Winsun Global Tech, Bengaluru | Jan 2023 – May 2023 |
+
+**Cybersecurity:** built a malware detection system analysing 500+ Sysmon events daily, with 12+ detection rules and 100% detection accuracy in attack simulations.
+**AWS:** deployed backend applications on EC2, used S3 for file storage, and configured IAM permissions for access control.
+
+---
+
+# 🎓 Education
+
+* **B.Tech (Computer Science), PES University**: CGPA 7.16, 2026
+* **Diploma (CSE), Government Polytechnic College**: 87.1%, 2023
+* **10th Grade, Government High School, Betageri**: 83.7%, 2019
 
 ---
 
@@ -73,25 +158,13 @@ I'm an aspiring **Software Developer** focused on building practical application
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=veeresha2444&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
 </p>
 
----
-
-## 🔥 Contribution Streak
-
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=veeresha2444&theme=tokyonight&hide_border=true" />
 </p>
 
----
-
-## 📈 GitHub Activity
-
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=veeresha2444&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
 </p>
-
----
-
-## 🐍 My Contribution Snake
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/veeresha2444/veeresha2444/output/github-contribution-grid-snake.svg" alt="Contribution Snake" />
@@ -99,194 +172,32 @@ I'm an aspiring **Software Developer** focused on building practical application
 
 ---
 
-# 🧠 DSA & Problem Solving
-
-Currently strengthening my problem-solving skills with:
-
-```text
-Arrays
-   ↓
-Strings
-   ↓
-Searching & Sorting
-   ↓
-Hashing
-   ↓
-Linked Lists
-   ↓
-Stack & Queue
-   ↓
-Recursion
-   ↓
-Trees
-   ↓
-Heaps
-   ↓
-Graphs
-   ↓
-Dynamic Programming
-```
-
-### 🎯 Problem-Solving Goals
-
-* Solve coding problems consistently
-* Improve algorithmic thinking
-* Understand time and space complexity
-* Write clean and optimized code
-* Prepare for technical interviews
-
----
-
-# 💼 Featured Projects
-
-## 💊 Medicine Supply Management System
-
-A database-driven application designed to manage medicines, suppliers, customers and purchase orders.
-
-### Technologies
-
-`Python` `Flask` `MySQL` `HTML` `CSS`
-
-### Features
-
-* 💊 Medicine management
-* 🏢 Supplier management
-* 👤 Customer management
-* 📦 Product management
-* 🧾 Purchase order management
-* 🗄️ MySQL database integration
-* 🔌 Backend API integration
-
----
-
-## ⚛️ React Projects
-
-Building frontend applications using modern React concepts.
-
-### Technologies
-
-`React` `JavaScript` `Redux Toolkit` `HTML` `CSS`
-
-### Concepts
-
-* Components
-* Props
-* State
-* Hooks
-* `useState`
-* `useReducer`
-* Redux
-* Redux Toolkit
-* API integration
-* CRUD operations
-
----
-
-## ☁️ AWS Cloud Projects
-
-Hands-on experience with AWS cloud services.
-
-### Technologies
-
-`AWS EC2` `AWS S3` `AWS IAM`
-
-### Focus Areas
-
-* 🚀 Backend deployment
-* ☁️ Cloud infrastructure
-* 📦 Object storage
-* 🔐 IAM permissions
-* 🛡️ Least-privilege access
-
----
-
-# 🎓 Core Computer Science
-
-```text
-Object-Oriented Programming
-        │
-        ├── Encapsulation
-        ├── Inheritance
-        ├── Polymorphism
-        └── Abstraction
-
-Data Structures & Algorithms
-        │
-        ├── Arrays
-        ├── Linked Lists
-        ├── Stack
-        ├── Queue
-        ├── Trees
-        ├── Graphs
-        └── Dynamic Programming
-
-Database Management
-        │
-        ├── SQL
-        ├── Joins
-        ├── Normalization
-        ├── Transactions
-        └── Database Design
-```
-
----
-
 # 📚 Currently Learning
 
 <p align="center">
 
-`Java` • `Spring Boot` • `React` • `Redux` • `DSA` • `SQL` • `REST APIs`
+`Java` • `Spring Boot` • `Hibernate / JPA` • `Microservices` • `React` • `DSA` • `REST APIs` • `Software Testing`
 
 </p>
-
-My current focus is becoming stronger in **Java Full Stack Development** while improving my DSA and interview problem-solving skills.
-
----
-
-# 📊 My Development Journey
-
-```text
-Java
-████████████████████░░ 90%
-
-DSA
-███████████████░░░░░░░ 70%
-
-React
-████████████████░░░░░░ 80%
-
-SQL
-█████████████████░░░░░ 85%
-
-Python
-███████████████░░░░░░░ 75%
-
-AWS
-████████████░░░░░░░░░░ 60%
-```
-
-> These percentages represent my current learning focus, not formal proficiency scores.
 
 ---
 
 # 🏆 Goals
 
-* [ ] Become a strong Java developer
-* [ ] Master DSA
-* [ ] Build production-ready full-stack applications
-* [ ] Improve backend development
-* [ ] Strengthen SQL and database concepts
-* [ ] Build more AWS projects
-* [ ] Contribute to open-source projects
-* [ ] Crack software development interviews 🚀
+- [x] Build a full stack project with Spring Boot and React
+- [x] Learn Hibernate ORM and entity relationships
+- [x] Complete AWS and cybersecurity internships
+- [ ] Become a strong Java full stack developer
+- [ ] Master DSA
+- [ ] Build production-ready applications
+- [ ] Contribute to open-source projects
+- [ ] Crack software development interviews 🚀
 
 ---
 
 # 💡 Developer Mindset
 
 > **Learn → Build → Break → Debug → Improve → Repeat.**
-
-I believe real programming skills come from actually building things, making mistakes, debugging them, and understanding why the solution works.
 
 ---
 
@@ -298,22 +209,18 @@ I believe real programming skills come from actually building things, making mis
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/">
+<a href="https://linkedin.com/in/veereshaganji">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://veeresha2444.github.io">
+<img src="https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge&logo=githubpages&logoColor=white"/>
+</a>
+
+<a href="mailto:ganjiveeresh99@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </p>
 
----
-
-# ⭐ Thanks for Visiting!
-
-<p align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!;Keep+Learning+%F0%9F%93%9A;Keep+Building+%F0%9F%9A%80;Keep+Growing+%F0%9F%92%BB" />
-
-</p>
-
-<p align="center">
-  ⭐ Star my repositories if you find them useful!
-</p>
+<p align="center">⭐ Star my repositories if you find them useful!</p>
