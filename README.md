@@ -706,7 +706,7 @@ I am open to connecting with developers, recruiters and technology professionals
 
 📧 **ganjiveeresh99@gmail.com**
 
-📱 **9353549959**
+
 
 </div>
 
