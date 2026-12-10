@@ -187,7 +187,7 @@ Computer Science graduate with knowledge of Python, Java, SQL and software testi
 </td>
 <td width="32%" valign="middle" align="center">
 
-<img width="100%" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=85" alt="Cloud infrastructure and AWS computing" title="AWS Cloud Engineering"/>
+<img width="100%" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS533ZqX4vT0Iu4yoeYo0p5vlA2SAVHFEmM3UGJMExalA&s=10"/>
 
 <sub>AWS Cloud Infrastructure</sub>
 
