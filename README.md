@@ -275,7 +275,7 @@ Developed an employee management system with CRUD operations, salary policies an
 </td>
 <td width="32%" valign="middle" align="center">
 
-<img width="100%" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=85" alt="Employee management and workforce analytics dashboard" title="Nexora HR"/>
+<img width="100%" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM_0oy5GtyXjtDjjROHbR9F9rLpGZm_VsQr4psu3IZDA&s=10"/>
 
 <sub>Employee Analytics Dashboard</sub>
 
@@ -324,7 +324,7 @@ The project focuses on supporting low-resource Indian languages, including **Kon
 </td>
 <td width="32%" valign="middle" align="center">
 
-<img width="100%" src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1000&q=85" alt="Artificial intelligence and natural language processing" title="Echoes of Vanishing Voices"/>
+<img width="100%" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6sMfZWJrU6DyOU5yvOYgti6c4F-GxvHsIviF-_umRv-rzyilhqoquKxY&s=10"/>
 
 <sub>AI Multilingual Translation</sub>
 
@@ -366,7 +366,7 @@ Developed a Python-based malware detection system using Sysmon logs to monitor P
 </td>
 <td width="32%" valign="middle" align="center">
 
-<img width="100%" src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1000&q=85" alt="Cybersecurity threat detection and malware analysis" title="Fileless Malware Detection"/>
+<img width="100%" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTYK2sOsCl2K2WEvQwbix5mhGnJfHpCej1vBqhvmn8DdBInZItnsq881Iu&s=10"/>
 
 <sub>Fileless Malware Analysis</sub>
 
@@ -409,7 +409,7 @@ Built an observability platform for distributed services to track API metrics an
 </td>
 <td width="32%" valign="middle" align="center">
 
-<img width="100%" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=85" alt="Application monitoring and observability dashboard" title="Monitoring and Observability"/>
+<img width="100%" src="https://vfunction.com/wp-content/uploads/2025/05/Splunk-1024x683.png"/>
 
 <sub>Application Monitoring Dashboard</sub>
 
