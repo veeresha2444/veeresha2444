@@ -753,7 +753,8 @@ I am open to connecting with developers, recruiters and technology professionals
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,35:4C1D95,70:172554,100:020617&height=180&section=footer&animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&duration=2400&pause=900&color=22D3EE&center=true&vCenter=true&width=750&lines=Thanks+for+visiting+my+GitHub+profile!;Keep+Building.+Keep+Learning.;See+You+In+The+Next+Commit+%F0%9F%9A%80"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&duration=2400&pause=900&color=22D3EE&center=true&vCenter=true&width=750&lines=Thanks+
+     for+visiting+my+GitHub+profile!;Keep+Building.+Keep+Learning.;See+You+In+The+Next+Commit+%F0%9F%9A%80"/>
 
 <br/>
 
