@@ -449,7 +449,7 @@ Developed a cloud-based medicine inventory application to manage stock, supplier
 </td>
 <td width="32%" valign="middle" align="center">
 
-<img width="100%" src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=85" alt="Medicine supply and healthcare inventory" title="Medicine Supply Management"/>
+<img width="100%" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFhIn6LmK94sZuEwdJkJp2R0Po0QCryqy06K3X9xyUfRfzVBptB3IIZAmL&s=10"/>
 
 <sub>Medicine Inventory Dashboard</sub>
 
@@ -459,43 +459,6 @@ Developed a cloud-based medicine inventory application to manage stock, supplier
 
 ---
 
-### 🛒 PROJECT 06 — ONLINE SHOPPING MANAGEMENT SYSTEM
-
-**Java-Based Shopping Application**
-
-<table>
-<tr>
-<td width="68%" valign="top">
-
-**TECHNOLOGY STACK**
-
-`Java 17` `Hibernate` `MySQL` `Maven`
-
-**PROJECT OVERVIEW**
-
-Developed an online shopping management application using Java and Hibernate for structured data management.
-
-**IMPLEMENTATION**
-- Java 17 application development.
-- Hibernate ORM integration.
-- MySQL database operations.
-- DAO design pattern.
-- Entity relationships.
-- Transaction management and rollback.
-- Maven dependency management.
-
-<a href="https://github.com/veeresha2444/online-shopping"><img src="https://img.shields.io/badge/VIEW_GITHUB_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-
-</td>
-<td width="32%" valign="middle" align="center">
-
-<img width="100%" src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1000&q=85" alt="Online shopping and e-commerce application" title="Online Shopping Management"/>
-
-<sub>E-Commerce Management Dashboard</sub>
-
-</td>
-</tr>
-</table>
 
 ---
 
